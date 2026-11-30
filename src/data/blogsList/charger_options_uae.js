@@ -309,7 +309,7 @@ export const chargerOptions = [
           "name"  : "What happens if my EV runs out of charge on the road in Dubai?",
           "acceptedAnswer": {
               "@type" : "Answer",
-              "text"  : "A mobile unit comes to you and recharges the car on the spot, so you do not need a tow truck. PlusX reaches you in about an hour and delivers up to 10 kWh, around 50 km of range, from AED 145, enough to get to the nearest charger or home."
+              "text"  : "A mobile unit comes to you and recharges the car on the spot, so you do not need a tow truck. PlusX reaches you in about an hour and delivers up to 10 kWh, around 50 km of range, from AED 185, enough to get to the nearest charger or home."
           }
         },
         {
