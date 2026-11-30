@@ -7,27 +7,50 @@ function Faqs() {
     "@context"  : "https://schema.org",
     "@type"     : "FAQPage",
     "mainEntity": [
+        // {
+        //     "@type" : "Question",
+        //     "name"  : "My Tesla ran out of charge in Dubai. What should I do?",
+        //     "acceptedAnswer": {
+        //         "@type" : "Answer",
+        //         "text"  : "Turn on hazard lights, stay in a safe spot and contact PlusX via the app, WhatsApp or phone. We charge your Tesla on the spot so you can drive on without a tow."
+        //     }
+        // },{
+        //     "@type" : "Question",
+        //     "name"  : "Can you charge a Tesla in basement parking?",
+        //     "acceptedAnswer": {
+        //         "@type" : "Answer",
+        //         "text"  : "Yes. Our mobile charging van carries its own energy and needs no socket, so we charge your Tesla in its bay, even on basement levels."
+        //     }
+        // },
+        // {
+        //     "@type" : "Question",
+        //     "name"  : "My Tesla won't unlock or start. Is it the 12V battery?",
+        //     "acceptedAnswer": {
+        //         "@type" : "Answer",
+        //         "text"  : "Often, yes. When the low-voltage battery is drained, the screen goes black and the car stops responding even if the main battery has charge. We jump-start it on site during the same visit."
+        //     }
+        // },
         {
             "@type" : "Question",
-            "name"  : "My Tesla ran out of charge in Dubai. What should I do?",
+            "name"  : "Which Tesla models can you charge?",
             "acceptedAnswer": {
                 "@type" : "Answer",
-                "text"  : "Turn on hazard lights, stay in a safe spot and contact PlusX via the app, WhatsApp or phone. We charge your Tesla on the spot so you can drive on without a tow."
+                "text"  : "PlusX Electric supports charging for Tesla Model 3, Model Y, Model S, and Model X with compatible charging connectors."
             }
         },{
             "@type" : "Question",
-            "name"  : "Can you charge a Tesla in basement parking?",
+            "name"  : "How much range does a 30 kWh top-up add to a Model 3 or Model Y?",
             "acceptedAnswer": {
                 "@type" : "Answer",
-                "text"  : "Yes. Our mobile charging van carries its own energy and needs no socket, so we charge your Tesla in its bay, even on basement levels."
+                "text"  : "A 30 kWh top-up can typically add around 150–200 km of range, depending on the model, driving conditions, and energy consumption."
             }
         },
         {
             "@type" : "Question",
-            "name"  : "My Tesla won't unlock or start. Is it the 12V battery?",
+            "name"  : "Can you install a Tesla Wall Connector in my apartment?",
             "acceptedAnswer": {
                 "@type" : "Answer",
-                "text"  : "Often, yes. When the low-voltage battery is drained, the screen goes black and the car stops responding even if the main battery has charge. We jump-start it on site during the same visit."
+                "text"  : "Yes, subject to building management approval, parking availability, electrical capacity, and installation requirements. PlusX Electric can help assess your setup."
             }
         },
         {

@@ -21,15 +21,16 @@ function WhyChoose() {
           
           <Animated className={style.rightContent} animation="fade" easing="ease-in" duration={1000}>
             <h2 className={`${style.whyWeChoose}`}>
-              Tesla Stranded With a Dead Battery? When to Call PlusX
+              Tesla Out of Charge? When to Call PlusX
+              {/* Tesla Stranded With a Dead Battery? When to Call PlusX */}
             </h2>
             {/* <br className={style.headingBreakLine} /> */}
             {/* <p className={style.whyChooseSubTitle}>With a strong emphasis on reliability and convenience, PlusX Electric offers mobile EV charging service Dubai:</p> */}
 
             <ul className={style.keyPoint}>
-              <li><span><strong>Tesla shows 0% or "charge now"</strong> and the nearest charger is too far to reach.</span></li>
+              <li><span><strong>Tesla shows 0% or &quot;charge now&quot;</strong> and the nearest charger is too far to reach.</span></li>
               <li><span><strong>Tesla stuck in basement parking</strong> with no charging point in your building.</span></li>
-              <li><span><strong>Tesla won't start or unlock</strong> because the 12V battery is dead.The screen is black and the car won't respond.</span></li>
+              <li><span><strong>Tesla won&apos;t start or unlock</strong> because the 12V battery is dead.The screen is black and the car won&apos;t respond.</span></li>
               <li><span><strong>Ran out of charge on the highway</strong> or in a car park far from a Supercharger.</span></li>
               <li><span><strong>No charger at home</strong> and you need a top-up before a long drive.</span></li>
             </ul>

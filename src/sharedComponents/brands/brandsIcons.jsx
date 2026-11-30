@@ -13,7 +13,7 @@ import Tesla      from "@/assets/images/landing-pages/brands-logo/Plusx_electric
 // import MG         from "@/assets/images/landing-pages/brands-logo/Plusx_electric_EV_brand_mg_logo.webp";
 
 const brands = [
-  { icon: Tesla,    alt : "Tesla mobile EV charging Dubai" },
+  { icon: Tesla,    alt : "Tesla" },
   { icon: Cadilac,  alt : "Cadillac EV charging service Dubai" },
   { icon: BMW,      alt : "BMW portable EV charger Dubai" },
   { icon: BYD,      alt : "BYD EV charging Dubai" },

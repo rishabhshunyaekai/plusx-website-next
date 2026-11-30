@@ -18,7 +18,7 @@ import DownloadApp    from "@/sharedComponents/downloadApp/downloadApp";
 
 const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL;
 export const metadata = {
-  title         : "Tesla Charging Dubai | Mobile Charging & Roadside Rescue",
+  title         : "Tesla Mobile Charging & Roadside Help in Dubai | PlusX Electric",
   description   : "Tesla out of charge in Dubai? PlusX Electric charges your Model 3, Y, S or X on the spot: at home, in basement parking or on the road. Book on the app.",
   alternates    : {
       canonical : `${BASE_URL}/tesla-ev-charging-dubai`,

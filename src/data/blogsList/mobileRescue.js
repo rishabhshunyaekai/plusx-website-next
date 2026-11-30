@@ -100,7 +100,7 @@ export const mobileRescue = [
   },
   {
     type: "paragraph",
-    text: `If your EV dies in a parking garage anywhere in Dubai — mall, office tower, hotel valet, DIFC, residential basement — call a <a href="/ev-breakdown-assistance" target="__blank">mobile EV rescue service</a> rather than a traditional tow truck. The reason is physical access. Most parking garages in the UAE have ceiling clearance between 2.1 and 2.4 meters, and a standard flatbed tow truck is 2.5 meters or taller. The truck simply can't drive in.`
+    text: `If your <a href="/tesla-ev-charging-dubai" target="__blank">EV dies in a parking garage anywhere in Dubai</a> — mall, office tower, hotel valet, DIFC, residential basement — call a <a href="/ev-breakdown-assistance" target="__blank">mobile EV rescue service</a> rather than a traditional tow truck. The reason is physical access. Most parking garages in the UAE have ceiling clearance between 2.1 and 2.4 meters, and a standard flatbed tow truck is 2.5 meters or taller. The truck simply can't drive in.`
   },
   {
     type: "paragraph",

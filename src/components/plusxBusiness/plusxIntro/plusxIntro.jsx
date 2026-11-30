@@ -11,7 +11,7 @@ function PlusxBusinessIntro() {
   return (
     <>
       {introData.map((section, index) => (
-        <IntroSection key={index} title={section.title} content={section.content} additionalContent={section.additionalContent} />
+        <IntroSection key={index} maintitle={section.title} content={section.content} additionalContent={section.additionalContent} />
       ))}
     </>
   );

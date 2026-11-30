@@ -134,7 +134,7 @@ export const basementParking = [
   },
   {
     type: "paragraph",
-    text: "Mobile EV rescue services operate from vehicles built on standard commercial van chassis. They're designed to navigate exactly the environments where EVs actually break down — basement parking levels, multi-storey garages, narrow villa compound roads, hotel underground valet areas."
+    text: `<a href="/tesla-ev-charging-dubai" target="_blank">Mobile EV rescue services</a> operate from vehicles built on standard commercial van chassis. They're designed to navigate exactly the environments where EVs actually break down — basement parking levels, multi-storey garages, narrow villa compound roads, hotel underground valet areas.`
   },
   {
     type: "paragraph",
@@ -155,6 +155,11 @@ export const basementParking = [
   {
     type: "paragraph",
     text: `PlusX Electric's <a href="/ev-breakdown-assistance" target="__blank">on-site EV breakdown support</a> was specifically designed for these scenarios — urban Dubai environments where traditional roadside assistance physically cannot operate.`
+  },
+  {
+    type: "heading",
+    level: 2,
+    text: `<a href="/tesla-ev-charging-dubai" target="_blank">Can Mobile EV Charging Rescue a Stranded Tesla?</a>`
   },
   {
     type: "heading",

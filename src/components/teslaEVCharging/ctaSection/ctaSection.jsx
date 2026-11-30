@@ -3,7 +3,8 @@ import AppSection from "./appSection";
 
 function ctaSection() {
   const cta = {
-    title       : "Where We Serve",
+    // title       : "Where We Serve",
+    title       : "Where PlusX Charges Your Tesla",
     description : "Tesla charging across Dubai, including Downtown, Dubai Marina, JLT, JVC, Business Bay, Palm Jumeirah, Dubai Hills, Arabian Ranches, Al Barsha, Deira, Dubai South and along Sheikh Zayed Road.",
     image       : mobileApp,
   }
