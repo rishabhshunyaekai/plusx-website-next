@@ -9,7 +9,7 @@ export default function sitemap() {
     },
     {
       url             : `${baseUrl}mobile-ev-charging-dubai`,
-      lastModified    : new Date("2026-09-30T05:44:30+01:00"),
+      lastModified    : new Date("2026-11-30T05:44:30+01:00"),
       changeFrequency : "weekly",
       priority        : 0.9,
     },
@@ -27,13 +27,13 @@ export default function sitemap() {
     },
     {
       url             : `${baseUrl}ev-charger-installation-uae`,
-      lastModified    : new Date("2026-09-03T05:44:30+01:00"),
+      lastModified    : new Date("2026-11-30T05:44:30+01:00"),
       changeFrequency : "weekly",
       priority        : 0.9,
     },
     {
       url             : `${baseUrl}ev-charger-installation-uae/ac-dc-ev-chargers`,
-      lastModified    : new Date("2026-09-15T05:44:30+01:00"),
+      lastModified    : new Date("2026-11-30T05:44:30+01:00"),
       changeFrequency : "weekly",
       priority        : 0.9,
     },
@@ -45,7 +45,7 @@ export default function sitemap() {
     },
     {
       url             : `${baseUrl}ev-breakdown-assistance`,
-      lastModified    : new Date("2026-11-14T05:44:30+01:00"),
+      lastModified    : new Date("2026-11-30T05:44:30+01:00"),
       changeFrequency : "weekly",
       priority        : 0.9,
     },
@@ -81,7 +81,7 @@ export default function sitemap() {
     },
     {
       url             : `${baseUrl}ev-charger-installation-dubai-apartments`,
-      lastModified    : new Date("2026-06-10T05:44:30+01:00"),
+      lastModified    : new Date("2026-11-30T05:44:30+01:00"),
       changeFrequency : "weekly",
       priority        : 0.9,
     },
@@ -93,7 +93,7 @@ export default function sitemap() {
     },
     {
       url             : `${baseUrl}tesla-ev-charging-dubai`,
-      lastModified    : new Date("2026-11-14T05:44:30+01:00"),
+      lastModified    : new Date("2026-11-30T05:44:30+01:00"),
       changeFrequency : "weekly",
       priority        : 0.9,
     },
@@ -407,7 +407,7 @@ export default function sitemap() {
     },
     {
       url             : `${baseUrl}dead-ev-in-a-dubai-basement-parking-garage`,
-      lastModified    : new Date("2026-07-19T05:44:30+01:00"),
+      lastModified    : new Date("2026-11-30T05:44:30+01:00"),
       changeFrequency : "weekly",
       priority        : 0.7,
     },
