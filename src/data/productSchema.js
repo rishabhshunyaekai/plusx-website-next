@@ -18,6 +18,10 @@ export const productSchema = [
       priceValidUntil: "REPLACE_WITH_DATE",
       availability: "https://schema.org/InStock",
       itemCondition: "https://schema.org/NewCondition",
+      hasMerchantReturnPolicy: {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "AE",
+      }
     },
     additionalProperty: [
       {
@@ -76,6 +80,10 @@ export const productSchema = [
       priceValidUntil: "REPLACE_WITH_DATE",
       availability: "https://schema.org/InStock",
       itemCondition: "https://schema.org/NewCondition",
+      hasMerchantReturnPolicy: {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "AE",
+      }
     },
     additionalProperty: [
       {
@@ -115,7 +123,7 @@ export const productSchema = [
       },
     ],
   },
-   {
+  {
     "@context": "https://schema.org/",
     "@type": "Product",
     name: "Wall Charger AC 7kW – Ultra Series",
@@ -134,6 +142,10 @@ export const productSchema = [
       priceValidUntil: "REPLACE_WITH_DATE",
       availability: "https://schema.org/InStock",
       itemCondition: "https://schema.org/NewCondition",
+      hasMerchantReturnPolicy: {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "AE",
+      }
     },
     additionalProperty: [
       {
@@ -192,6 +204,10 @@ export const productSchema = [
       priceValidUntil: "REPLACE_WITH_DATE",
       availability: "https://schema.org/InStock",
       itemCondition: "https://schema.org/NewCondition",
+      hasMerchantReturnPolicy: {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "AE",
+      }
     },
     additionalProperty: [
       {
@@ -250,6 +266,10 @@ export const productSchema = [
       priceValidUntil: "REPLACE_WITH_DATE",
       availability: "https://schema.org/InStock",
       itemCondition: "https://schema.org/NewCondition",
+      hasMerchantReturnPolicy: {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "AE",
+      }
     },
     additionalProperty: [
       {
@@ -308,6 +328,10 @@ export const productSchema = [
       priceValidUntil: "REPLACE_WITH_DATE",
       availability: "https://schema.org/InStock",
       itemCondition: "https://schema.org/NewCondition",
+      hasMerchantReturnPolicy: {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "AE",
+      }
     },
     additionalProperty: [
       {
@@ -366,6 +390,10 @@ export const productSchema = [
       priceValidUntil: "REPLACE_WITH_DATE",
       availability: "https://schema.org/InStock",
       itemCondition: "https://schema.org/NewCondition",
+      hasMerchantReturnPolicy: {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "AE",
+      }
     },
     additionalProperty: [
       {
@@ -424,6 +452,10 @@ export const productSchema = [
       priceValidUntil: "REPLACE_WITH_DATE",
       availability: "https://schema.org/InStock",
       itemCondition: "https://schema.org/NewCondition",
+      hasMerchantReturnPolicy: {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "AE",
+      }
     },
     additionalProperty: [
       {
@@ -482,6 +514,10 @@ export const productSchema = [
       priceValidUntil: "REPLACE_WITH_DATE",
       availability: "https://schema.org/InStock",
       itemCondition: "https://schema.org/NewCondition",
+      hasMerchantReturnPolicy: {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "AE",
+      }
     },
     additionalProperty: [
       {
@@ -540,6 +576,10 @@ export const productSchema = [
       priceValidUntil: "REPLACE_WITH_DATE",
       availability: "https://schema.org/InStock",
       itemCondition: "https://schema.org/NewCondition",
+      hasMerchantReturnPolicy: {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "AE",
+      }
     },
     additionalProperty: [
       {
@@ -598,6 +638,10 @@ export const productSchema = [
       priceValidUntil: "REPLACE_WITH_DATE",
       availability: "https://schema.org/InStock",
       itemCondition: "https://schema.org/NewCondition",
+      hasMerchantReturnPolicy: {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "AE",
+      }
     },
     additionalProperty: [
       {
@@ -656,6 +700,10 @@ export const productSchema = [
       priceValidUntil: "REPLACE_WITH_DATE",
       availability: "https://schema.org/InStock",
       itemCondition: "https://schema.org/NewCondition",
+      hasMerchantReturnPolicy: {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "AE",
+      }
     },
     additionalProperty: [
       {
@@ -716,6 +764,10 @@ export const productSchema = [
       priceValidUntil: "REPLACE_WITH_DATE",
       availability: "https://schema.org/InStock",
       itemCondition: "https://schema.org/NewCondition",
+      hasMerchantReturnPolicy: {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "AE",
+      }
     },
     additionalProperty: [
       {
@@ -750,6 +802,10 @@ export const productSchema = [
       priceValidUntil: "REPLACE_WITH_DATE",
       availability: "https://schema.org/InStock",
       itemCondition: "https://schema.org/NewCondition",
+      hasMerchantReturnPolicy: {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "AE",
+      }
     },
     additionalProperty: [
       {

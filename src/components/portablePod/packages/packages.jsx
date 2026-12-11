@@ -78,7 +78,7 @@ function Packages() {
       <div className="wrapper">
         <div className={styles.buttonContainer}>
           <CTAButton className={styles.ctaButton} text="Book via App" handler="portablePage" />
-          <RedirectToWhatsapp className={styles.ctaButton} isShowIcon={false} text="Enquire via WhatsApp"/>
+          <RedirectToWhatsapp className={styles.ctaButton} isShowIcon={false} isRSA={true} text="Enquire via WhatsApp"/>
         </div>
       </div>
     </>

@@ -71,6 +71,10 @@ export function generateProductSchema(product, productUrl, imageUrl) {
                           "@type": "Organization",
                           name: "PlusX Electric",
                         },
+      hasMerchantReturnPolicy: {
+                                "@type"            : "MerchantReturnPolicy",
+                                applicableCountry  : "AE",
+                              },
     };
   }
 

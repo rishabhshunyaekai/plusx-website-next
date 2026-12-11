@@ -9,7 +9,7 @@ export default function sitemap() {
     },
     {
       url             : `${baseUrl}mobile-ev-charging-dubai`,
-      lastModified    : new Date("2026-11-30T05:44:30+01:00"),
+      lastModified    : new Date("2026-12-11T05:44:30+01:00"),
       changeFrequency : "weekly",
       priority        : 0.9,
     },
