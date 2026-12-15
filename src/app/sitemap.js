@@ -3,13 +3,13 @@ export default function sitemap() {
   return [
     {
       url             : baseUrl,
-      lastModified    : new Date("2026-09-30T05:44:30+01:00"),
+      lastModified    : new Date("2026-12-16T05:44:30+01:00"),
       changeFrequency : "weekly",
       priority        : 1,
     },
     {
       url             : `${baseUrl}mobile-ev-charging-dubai`,
-      lastModified    : new Date("2026-12-11T05:44:30+01:00"),
+      lastModified    : new Date("2026-12-16T05:44:30+01:00"),
       changeFrequency : "weekly",
       priority        : 0.9,
     },
@@ -39,7 +39,7 @@ export default function sitemap() {
     },
     {
       url             : `${baseUrl}ev-charger-installation-uae/ev-accessories`,
-      lastModified    : new Date("2026-09-15T05:44:30+01:00"),
+      lastModified    : new Date("2026-12-16T05:44:30+01:00"),
       changeFrequency : "weekly",
       priority        : 0.9,
     },
@@ -51,7 +51,7 @@ export default function sitemap() {
     },
     {
       url             : `${baseUrl}commercial-ev-charging-solutions`,
-      lastModified    : new Date("2026-07-08T05:44:30+01:00"),
+      lastModified    : new Date("2026-12-16T05:44:30+01:00"),
       changeFrequency : "weekly",
       priority        : 0.9,
     },
@@ -115,6 +115,12 @@ export default function sitemap() {
     {
       url             : `${baseUrl}ev-charger-installation-uae/ac-dc-ev-chargers/7kw-ac-wall-charger-ultra-series`,
       lastModified    : new Date("2026-11-05T05:44:30+01:00"),
+      changeFrequency : "weekly",
+      priority        : 0.9,
+    },
+    {
+      url             : `${baseUrl}ev-charger-installation-uae/ac-dc-ev-chargers/11kw-ac-wall-charger-ultra-series`,
+      lastModified    : new Date("2026-12-16T05:44:30+01:00"),
       changeFrequency : "weekly",
       priority        : 0.9,
     },
@@ -183,6 +189,36 @@ export default function sitemap() {
     {
       url             : `${baseUrl}ev-charger-installation-uae/ev-accessories/carry-bag-for-portable-ev-charger`,
       lastModified    : new Date("2026-09-15T05:44:30+01:00"),
+      changeFrequency : "weekly",
+      priority        : 0.9,
+    },
+    {
+      url             : `${baseUrl}ev-charger-installation-uae/ev-accessories/ccs2-to-ccs1-adapter`,
+      lastModified    : new Date("2026-12-16T05:44:30+01:00"),
+      changeFrequency : "weekly",
+      priority        : 0.9,
+    },
+    {
+      url             : `${baseUrl}ev-charger-installation-uae/ev-accessories/ccs2-to-gbt-adapter`,
+      lastModified    : new Date("2026-12-16T05:44:30+01:00"),
+      changeFrequency : "weekly",
+      priority        : 0.9,
+    },
+    {
+      url             : `${baseUrl}ev-charger-installation-uae/ev-accessories/ccs2-to-nacs-adapter`,
+      lastModified    : new Date("2026-12-16T05:44:30+01:00"),
+      changeFrequency : "weekly",
+      priority        : 0.9,
+    },
+    {
+      url             : `${baseUrl}ev-charger-installation-uae/ev-accessories/type-2-to-type-1-adapter`,
+      lastModified    : new Date("2026-12-16T05:44:30+01:00"),
+      changeFrequency : "weekly",
+      priority        : 0.9,
+    },
+    {
+      url             : `${baseUrl}ev-charger-installation-uae/ev-accessories/type-2-to-type-2-adapter`,
+      lastModified    : new Date("2026-12-16T05:44:30+01:00"),
       changeFrequency : "weekly",
       priority        : 0.9,
     },

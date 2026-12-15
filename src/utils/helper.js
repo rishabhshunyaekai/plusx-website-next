@@ -23,7 +23,8 @@ export function handleDeviceRedirect(fallbackUrl) {
   } else if (isAndroid) {
     window.location.replace(PLAY_STORE_URL);
   } else {
-    window.location.replace(fallbackUrl);
+    window.location.replace(APPLE_STORE_URL);
+    // window.location.replace(fallbackUrl);
   }
 }
 

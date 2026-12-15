@@ -17,8 +17,16 @@ function ProductCard({ product, url }) {
         </div>
 
         {/* <Link to={`${url}/${product.name}`} className={styles.button}> */}
-        <button type="button" className={styles.button}>
-          View Details <FaArrowRightLong />
+        <button type="button" className={styles.button} disabled={!product.inStock}>
+          {product.inStock ? (
+            <>
+              View Details <FaArrowRightLong />
+            </>
+          ) : (
+            <>
+              Out of Stock <FaArrowRightLong />
+            </>
+          )}
         </button>
 
       </div>

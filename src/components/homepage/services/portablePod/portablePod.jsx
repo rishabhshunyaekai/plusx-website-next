@@ -4,7 +4,7 @@ import style      from "./portablePod.module.css";
 import Animated   from "@/sharedComponents/animatedComponent/animated";
 import PowerPod   from "@/assets/images/homepage/Plusx_electric_Mobile_EV_Charging_homepage_image.png";
 
-function PortablePod() {
+function MobileEVCharging() {
   return (
     <section className={`${style.wrapper}`}>
       <div className={`container ${style.container}`}>
@@ -12,9 +12,9 @@ function PortablePod() {
           <div className={`lg:col-span-2`}>
             <Animated className={style.contentWrapper} animation="slide-right" easing="ease-out" duration={1000}>
               <h2 className={style.cardTitle}>
-                <Link href="/mobile-ev-charging-dubai">Mobile & Portable EV Charging</Link>
+                <Link href="/mobile-ev-charging-dubai">Mobile EV Charging</Link>
               </h2>
-              <p className={style.cardSubTitle}>We deliver a portable EV charger to <br className={`${style.breakLine}`}/>your location — home, office, or parking.</p>
+              <p className={style.cardSubTitle}>We deliver EV charging to <br className={`${style.breakLine}`}/>your location — home, office, or parking.</p>
               <div className={`${style.buttonContainer}`}>
                 <Link href="/mobile-ev-charging-dubai" className={style.cardButton}>Know More</Link>
               </div>
@@ -31,4 +31,4 @@ function PortablePod() {
   );
 }
 
-export default PortablePod;
+export default MobileEVCharging;

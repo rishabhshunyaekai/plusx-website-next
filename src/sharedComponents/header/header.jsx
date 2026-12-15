@@ -16,7 +16,7 @@ import AppStore                       from "@/assets/images/homepage/Plusx_elect
 import PlayStore                      from "@/assets/images/homepage/Plusx_electric_google_play_app_download_image_icon.svg";
 
 import Icon1                          from "@/assets/images/homepage/navbar-icons/Plusx_electric_nav_mobile_ev_charging_icon.svg";
-import Icon2                          from "@/assets/images/homepage/navbar-icons/Plusx_electric_nav_pickup_dropoff_icon.svg";
+// import Icon2                          from "@/assets/images/homepage/navbar-icons/Plusx_electric_nav_pickup_dropoff_icon.svg";
 import Icon3                          from "@/assets/images/homepage/navbar-icons/Plusx_electric_nav_public_ev_charging_icon.svg";
 import Icon4                          from "@/assets/images/homepage/navbar-icons/Plusx_electric_nav_ev_charger_icon.svg";
 import Icon5                          from "@/assets/images/homepage/navbar-icons/Plusx_electric_nav_ev_breakdown_assistance_icon.svg";
@@ -119,12 +119,12 @@ function Header() {
                             </div>
                             <p>Mobile EV <br className={style.navBR} /> Charging</p>
                           </Link>
-                          <Link href="/ev-pickup-dropoff-charging-service" className={style.productIcons}>
+                          {/* <Link href="/ev-pickup-dropoff-charging-service" className={style.productIcons}>
                             <div className={style.icon}>
                               <Image src={Icon2} alt="PlusX Electric pickup dropoff" width={50} height={50} />
                             </div>
                             <p>Pickup & <br className={style.navBR} /> Dropoff</p>
-                          </Link>
+                          </Link> */}
                           <Link href="/ev-charger-installation-uae" className={style.productIcons}>
                             <div className={style.icon}>
                               <Image src={Icon3} alt="PlusX Electric EV charger installation" width={50} height={50} />
