@@ -3,7 +3,8 @@ import Achievements   from "@/components/homepage/achievements/achievements";
 import Intro          from "@/components/homepage/homeIntro/homeIntro";
 import PortablePod    from "@/components/homepage/services/portablePod/portablePod";
 import RSA            from "@/components/homepage/services/roadsideAssistance/roadsideAssistance";
-import PickupDropoff  from "@/components/homepage/services/pickupDropoff/pickupDropoff";
+// import PickupDropoff  from "@/components/homepage/services/pickupDropoff/pickupDropoff";
+import Chargers       from "@/components/homepage/services/chargers/chargers";
 import Charger        from "@/components/homepage/services/chargerInstallation/chargerInstallation";
 import ChargerShare   from "@/components/homepage/services/evChargeShare/evChargeShare";
 import CarService     from "@/components/homepage/services/chargeShare/chargeShare";
@@ -67,7 +68,8 @@ function HomePage() {
       <Achievements />
       <PortablePod />
       <RSA />
-      <PickupDropoff />
+      <Chargers />
+      {/* <PickupDropoff /> */}
       <Charger />
       <ChargerShare />
       <CarService />

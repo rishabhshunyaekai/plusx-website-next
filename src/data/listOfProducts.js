@@ -9,11 +9,11 @@ import UltraSeriesCharger   from "@/assets/images/ev-charger-installation-page/p
 //Accessories Images
 import FixedBase  from "@/assets/images/ev-charger-installation-page/products/accessories/plusx_electric_fixed_base.webp";
 import Bag        from "@/assets/images/ev-charger-installation-page/products/accessories/plusx_electric_bag.webp";
-// import CCS2CCS1   from "@/assets/images/ev-charger-installation-page/products/accessories/plusx_electric_CCS2_CCS1.webp";
-// import CCS2TOGBT  from "@/assets/images/ev-charger-installation-page/products/accessories/plusx_electric_CCS2_TO_GBT.webp";
-// import NACSTOT2   from "@/assets/images/ev-charger-installation-page/products/accessories/plusx_electric_NACS_TO_T2.webp";
-// import TYPE2TYPE1 from "@/assets/images/ev-charger-installation-page/products/accessories/plusx_electric_TYPE2_TYPE1.webp";
-// import T2T2       from "@/assets/images/ev-charger-installation-page/products/accessories/plusx_electric_T2_T2.webp";
+import CCS2CCS1   from "@/assets/images/ev-charger-installation-page/products/accessories/plusx_electric_CCS2_CCS1.webp";
+import CCS2TOGBT  from "@/assets/images/ev-charger-installation-page/products/accessories/plusx_electric_CCS2_TO_GBT.webp";
+import NACSTOT2   from "@/assets/images/ev-charger-installation-page/products/accessories/plusx_electric_NACS_TO_T2.webp";
+import TYPE2TYPE1 from "@/assets/images/ev-charger-installation-page/products/accessories/plusx_electric_TYPE2_TYPE1.webp";
+import T2T2       from "@/assets/images/ev-charger-installation-page/products/accessories/plusx_electric_T2_T2.webp";
 
 export const chargers = [
   { 
@@ -27,6 +27,7 @@ export const chargers = [
     compatible: "Works with all EVs",
     output: "AC 7 KW",
     warrenty: "3 years warranty from the date of installation",
+    inStock: true,
     metaTitle: "PlusX Portable EV Charger – Home & Commercial EV Charging",
     metaDescription: "Buy the PlusX Portable EV Charger – a 7 kW AC smart charger for homes, offices & fleets. Compatible with all GCC EVs. Safe, fast, and easy plug-and-charge.",
 
@@ -67,6 +68,7 @@ export const chargers = [
     compatible: "Works with all EVs",
     output: "AC 11 KW",
     warrenty: "3 years warranty from the date of installation",
+    inStock: true,
     metaTitle: "PlusX Portable EV Charger | Fast 11kW 3-Phase EV Charging",
     metaDescription: "Buy the PlusX Portable EV Charger — a compact, safe, and powerful EV charger 11kW 3 phase, compatible with all GCC EVs. Perfect for homes, offices, and fleets.",
 
@@ -107,6 +109,7 @@ export const chargers = [
     compatible: "Works with all EVs",
     output: "AC 7 KW",
     warrenty: "3 years warranty from the date of installation",
+    inStock: true,
     metaTitle: "PlusX Electric 7kW AC Wall Charger – Ultra Series",
     metaDescription: "Discover the PlusX Electric 7kW Ultra Series AC Wall Charger with smart LCD display, RFID authentication, Wi-Fi/4G connectivity and IP54 protection for reliable EV charging.",
 
@@ -143,6 +146,52 @@ export const chargers = [
   },
   {
     id: "evc-004",
+    name: "Wall Charger AC 11kW – Ultra Series",
+    slug: "11kw ac wall charger ultra series".toLowerCase().replace(/\s+/g, "-"),
+    price: "1799 AED",
+    previousPrice: "2000 AED",
+    image: UltraSeriesCharger,
+    description: "Experience smart and reliable EV charging with 11kW power, an LCD display, RFID access, and Wi-Fi/4G connectivity.",
+    compatible: "Works with all EVs",
+    output: "AC 11 kW",
+    warrenty: "3 years warranty from the date of installation",
+    inStock: true,
+    metaTitle: "PlusX Electric 11kW AC Wall Charger – Ultra Series",
+    metaDescription: "Discover the PlusX Electric 11kW Ultra Series AC Wall Charger with smart LCD display, RFID authentication, Wi-Fi/4G connectivity and IP54 protection for reliable EV charging.",
+
+    introData: {
+      title: "PlusX Electric 11kW AC Wall Charger – Ultra Series",
+      // buttonText: "Request Assistance",
+      // buttonText: "Download the app to required services",
+      // isDisplayButton: true,
+      // link: '#',
+      content: `Experience smart, efficient, and convenient EV charging with the PlusX Electric 11kW Ultra Series AC Wall Charger. Designed for residential and commercial use, this single- phase charger delivers up to 11kW of charging power. It features a 4.3-inch LCD display, PIN/RFID authentication, and Wi-Fi, 4G, and LAN connectivity for seamless charging management. With an IP54-rated enclosure and built-in overvoltage protection, it offers a reliable and user-friendly charging experience.`,
+      // content2: `Equipped with durable CCS2 connectors and bright indicator lights, it ensures smooth user interaction and clear charging visibility. The charger includes a complete protection system—covering leakage, overcurrent, surge, and temperature control—to maintain safe operation at high loads. With support for card authentication, plug-and-charge, and operators gain full flexibility in how charging is delivered. Built with a strong, weather-resistant enclosure, the PlusX DC 120kW charger is designed for long-term outdoor and indoor performance. Fully compatible with all GCC EVs, it is the ideal solution for providers seeking fast, stable, and scalable DC charging infrastructure.`,
+    },
+    disclaimer : {
+      title: "Disclaimer",
+      content: `EV charger features, specifications, and pricing may vary depending on the selected model and availability. Please refer to the quotation or \nproposal shared with you for the exact features, specifications, and applicable charges. Product images are for reference purposes \nonly. The actual charger's design, color, shape, or outer casing may vary depending on stock availability and model updates.`,
+    },
+    features: {
+      items: [
+        "11kW Charging Power: Delivers up to 11kW AC charging for electric vehicles",
+        "4.3-inch LCD Display: Easy-to-read screen for monitoring charging information.",
+        "Smart Connectivity: Supports Wi-Fi, 4G, and LAN connectivity.",
+        "Multiple Authentication Options: Secure charging access through PIN, RFID, or open mode.",
+        "IP54-Rated Protection: Designed to resist dust and water splashes.",
+        "Overvoltage Protection: Built-in protection against excessive voltage.",
+        "Single-Phase Charging: Operates on a 110–240V AC power supply.",
+        "32A Rated Current: Supports charging at up to 32 amps.",
+        "Mode 3 AC Charging: Supports Mode 3 charging technology.",
+        "Compact Design: Designed for convenient installation and everyday use.",
+        // "Start mode: card swipe / plug & play",
+      ],
+      buttonText: "Specification",
+      buttonLink: "#",
+    },
+  },
+  {
+    id: "evc-005",
     name: "Wall Charger AC 7KW",
     slug: "Wall Charger AC 7KW".toLowerCase().replace(/\s+/g, "-"),
     price: "1499 AED",
@@ -152,6 +201,7 @@ export const chargers = [
     compatible: "Works with all EVs",
     output: "AC 7 KW",
     warrenty: "3 years warranty from the date of installation",
+    inStock: false,
     metaTitle: "PlusX 7kW Wall Charger | Type 2 Home & Home EV Charging",
     metaDescription: "The PlusX Wall Charger AC 7kW – Type 2 offers safe, reliable, and easy home or workplace EV charging. Weatherproof, app-enabled, and fully compatible with all GCC electric vehicles.",
 
@@ -182,7 +232,7 @@ export const chargers = [
     },
   },
   {
-    id: "evc-005",
+    id: "evc-006",
     name: "Wall Charger AC 11kW",
     slug: "Wall Charger AC 11kW".toLowerCase().replace(/\s+/g, "-"),
     price: "1799 AED + VAT",
@@ -192,6 +242,7 @@ export const chargers = [
     compatible: "Works with all EVs",
     output: "AC 11 KW",
     warrenty: "3 years warranty from the date of installation",
+    inStock: false,
     metaTitle: "PlusX 11kW Wall Charger | Type 2 Home & Commercial EV Charging",
     metaDescription: "PlusX 11kW Wall Charger Type 2  weather resistance EV charging for home, villa and offices. App-enabled, plug & play, and built with advanced safety protections.",
 
@@ -222,7 +273,7 @@ export const chargers = [
     },
   },
   {
-    id: "evc-006",
+    id: "evc-007",
     name: "Wall Charger AC 22kW",
     slug: "Wall Charger AC 22kW".toLowerCase().replace(/\s+/g, "-"),
     price: "2499 AED + VAT",
@@ -232,6 +283,7 @@ export const chargers = [
     compatible: "Works with all EVs",
     output: "AC 22 KW",
     warrenty: "3 years warranty from the date of installation",
+    inStock: true,
     metaTitle: "PlusX 22kW Wall Charger | Type 2 Home & Office EV Charging",
     metaDescription: "PlusX 22kW Wall Charger Type 2—safe, weather-resistant EV charging for home, villa, office, and workplace installations. App-enabled with advanced protections and a 3-year warranty.",
 
@@ -263,7 +315,7 @@ export const chargers = [
     },
   },
   {
-    id: "evc-007",
+    id: "evc-008",
     name: "Movable Charger DC 20kW",
     slug: "Movable Charger DC 20kW".toLowerCase().replace(/\s+/g, "-"),
     price: "23000 AED",
@@ -273,6 +325,7 @@ export const chargers = [
     compatible: "Works with all EVs",
     output: "DC 20 KW",
     warrenty: "3 years warranty from the date of installation",
+    inStock: true,
     metaTitle: "PlusX DC 20kW Movable Charger | Portable CCS2 EV Charging",
     metaDescription: "PlusX Movable Charger DC 20kW CCS2—portable, safe, and easy on-site DC charging. Ideal for villas, apartments, hotels, malls & warehouses. Compatible with all GCC EVs.",
 
@@ -304,7 +357,7 @@ export const chargers = [
     },
   },
   {
-    id: "evc-008",
+    id: "evc-009",
     name: "Movable Charger DC 30kW",
     slug: "Movable Charger DC 30kW".toLowerCase().replace(/\s+/g, "-"),
     price: "28500 AED",
@@ -314,6 +367,7 @@ export const chargers = [
     compatible: "Works with all EVs",
     output: "DC 30 KW",
     warrenty: "3 years warranty from the date of installation",
+    inStock: true,
     metaTitle: "PlusX DC 30kW Movable Charger | Portable CCS2 EV Charging",
     metaDescription: "PlusX Movable Charger DC 30kW CCS2—portable, safe on-site DC charging with a 3-year warranty. Ideal for villas, apartments, hotels, malls, warehouses & commercial spaces.",
 
@@ -345,7 +399,7 @@ export const chargers = [
     },
   },
   {
-    id: "evc-009",
+    id: "evc-010",
     name: "Wallbox Charger DC 20kW",
     slug: "Wallbox Charger DC 20kW".toLowerCase().replace(/\s+/g, "-"),
     price: "22000 AED",
@@ -355,6 +409,7 @@ export const chargers = [
     compatible: "Works with all EVs",
     output: "DC 20 KW",
     warrenty: "3 years warranty from the date of installation",
+    inStock: true,
     metaTitle: "PlusX DC 20kW Wallbox | Home, Villa & Apartment DC Charging",
     metaDescription: "PlusX DC 20kW Wallbox Charger—compact, safe, and easy DC charging for homes, villas, and apartments. CCS2 connector, and full safety protections. GCC EV compatible.",
 
@@ -386,7 +441,7 @@ export const chargers = [
     },
   },
   {
-    id: "evc-010",
+    id: "evc-011",
     name: "Wallbox Charger DC 30kW",
     slug: "Wallbox Charger DC 30kW".toLowerCase().replace(/\s+/g, "-"),
     price: "28500 AED",
@@ -396,6 +451,7 @@ export const chargers = [
     compatible: "Works with all EVs",
     output: "DC 30 KW",
     warrenty: "3 years warranty from the date of installation",
+    inStock: true,
     metaTitle: "PlusX DC 30kW Wallbox | Home, Villa & Apartment DC Charger",
     metaDescription: "PlusX Wallbox DC 30kW CCS2—safe, compact DC charging for homes, villas, apartments, and commercial sites. Plug & play, and full safety features. GCC EV compatible.",
 
@@ -427,7 +483,7 @@ export const chargers = [
     },
   },
   {
-    id: "evc-011",
+    id: "evc-012",
     name: "High Power DC 60KW",
     slug: "High Power DC 60KW".toLowerCase().replace(/\s+/g, "-"),
     price: "75750 AED",
@@ -437,6 +493,7 @@ export const chargers = [
     compatible: "Works with all EVs",
     output: "DC 60 KW",
     warrenty: "3 years warranty from the date of installation",
+    inStock: true,
     metaTitle: "PlusX DC 60kW Fast Charger | High-Power Commercial EV Charging",
     metaDescription: "PlusX High Power DC 60kW fast, durable EV charger for public and commercial sites. With full safety protections and GCC EV compatible.",
 
@@ -468,7 +525,7 @@ export const chargers = [
     },
   },
   {
-    id: "evc-012",
+    id: "evc-013",
     name: "High Power DC 120KW",
     slug: "High Power DC 120KW".toLowerCase().replace(/\s+/g, "-"),
     price: "86500 AED",
@@ -478,6 +535,7 @@ export const chargers = [
     compatible: "Works with all EVs",
     output: "DC 120 KW",
     warrenty: "3 years warranty from the date of installation",
+    inStock: true,
     metaTitle: "PlusX DC 120kW Fast EV Charger | High Power EV Charger for GCC Vehicles",
     metaDescription: "PlusX High Power DC 120kW rapid, reliable EV charging for personal and commercial sites. CCS2, and full safety protections. Built for heavy duty GCC EV use.",
 
@@ -510,6 +568,11 @@ export const chargers = [
   },
 ];
 
+// export const chargersWithId = chargers.map((product, index) => ({
+//   ...product,
+//   id: `evc-${String(index + 1).padStart(3, "0")}`,
+// }));
+
 export const accessories = [
   { 
     id: "eva-001",
@@ -522,6 +585,7 @@ export const accessories = [
     compatible: "Portable EV Charger 7KW & 11KW",
     output: "AC 7 KW",
     warrenty: "3 years warranty from the date of installation",
+    inStock: true,
     metaTitle: "PlusX Wall Mount Bracket | Portable EV Charger Holder",
     metaDescription: "PlusX Wall Mount Bracket—secure, durable wall holder for portable EV chargers. Keeps charging setups organized and protected in homes, villas, offices, and commercial spaces.",
 
@@ -553,6 +617,7 @@ export const accessories = [
     compatible: "Portable EV Charger 7KW & 11KW",
     output: "AC 11 KW",
     warrenty: "3 years warranty from the date of installation",
+    inStock: true,
     metaTitle: "PlusX Carry Bag | Waterproof Portable EV Charger Storage",
     metaDescription: "PlusX Carry Bag—waterproof, durable storage for portable EV chargers. Protects against dust, moisture, and damage while ensuring easy, organized transport anywhere you go.",
 
@@ -573,178 +638,193 @@ export const accessories = [
       buttonLink: "#",
     },
   },
+  {
+    id: "eva-003",
+    name: "CCS2 to CCS1 Adapter",
+    slug: "CCS2 to CCS1 Adapter".toLowerCase().replace(/\s+/g, "-"),
+    price: "1100 AED",
+    previousPrice: "1499 AED",
+    image: CCS2CCS1,
+    description: "Connect US-standard CCS1 electric vehicles to CCS2 charging stations across the GCC and Europe, enabling convenient, reliable, and fast DC charging.",
+    compatible: "European/GCC spec to American spec",
+    output: "AC 7 KW",
+    warrenty: "2 years warranty from the date of installation",
+    inStock: true,
+    metaTitle: "CCS1 to CCS2 EV Charging Adapter | PlusX Electric",
+    metaDescription: "Charge US-spec electric vehicles at CCS2 stations with a CCS1 to CCS2 adapter. Supports up to 200A/1000V DC fast charging with built-in safety protection.",
 
-  // {
-  //   id: "eva-003",
-  //   name: "CCS2 to CCS1 Adapter",
-  //   slug: "CCS2 to CCS1 Adapter".toLowerCase().replace(/\s+/g, "-"),
-  //   price: "1100 AED",
-  //   previousPrice: "1499 AED",
-  //   image: CCS2CCS1,
-  //   description: "The PlusX Portable EV Charger is a powerful and compact charging solution designed for home, apartment, villa, office, commercial buildings, and fleet operations.",
-  //   compatible: "European/GCC spec to American spec",
-  //   output: "AC 7 KW",
-  //   warrenty: "2 years warranty from the date of installation",
+    introData: {
+      title: "PlusX CCS2 to CCS1 Adapter",
+      // buttonText: "Request Assistance",
+      // buttonText: "Download the app to required services",
+      // isDisplayButton: true,
+      // link: '#',
+      content: `This adapter lets electric vehicles with a US-standard CCS1 charging port connect to European-standard CCS2 charging stations. Perfect for charging US-spec EVs in regions that mainly use CCS2, such as the GCC or Europe. It supports fast DC charging, making it convenient for quick and reliable charging.`,
+    }
+    ,
+    features: {
+      items: [
+        "Enables high-speed DC charging for CCS1 vehicles via CCS2 charging stations (supports up to 200A / 1000V depending on charger capacity)",
+        "Works with most CCS1-standard electric vehicles including models from Ford, Chevrolet, Kia, Hyundai (US spec), and others",
+        "Built-in overvoltage, overcurrent, and short-circuit protection ensuring safe and stable charging",
+        "High-grade flame-retardant materials and weather-resistant casing (IP54 or higher) for outdoor use",
+        "No setup or configuration required — simply connect the adapter to the CCS2 charger and plug into your CCS1 vehicle",
+        "Ideal for EV owners traveling between regions where CCS2 infrastructure is more common (e.g., Europe, Middle East, Asia)",
+        "Lightweight design for easy storage in your vehicle’s trunk or glove compartment",
+      ],
+      buttonText: "Specification",
+      buttonLink: "#",
+    },
+  },
+  {
+    id: "eva-004",
+    name: "CCS2 TO GB/T Adapter",
+    slug: "CCS2 TO GBT Adapter".toLowerCase().replace(/\s+/g, "-"),
+    price: "3500 AED",
+    previousPrice: "4000 AED",
+    image: CCS2TOGBT,
+    description: "This GB/T to CCS2 adapter enables compatible electric vehicles to access fast DC charging stations, offering high-power performance, built-in safety protections, durable construction, and convenient plug-and-play operation.",
+    compatible: "European/GCC spec to Chinese spec",
+    output: "AC 11 KW",
+    warrenty: "2 years warranty from the date of installation",
+    inStock: true,
+    metaTitle: "GB/T to CCS2 EV Charging Adapter | PlusX Electric",
+    metaDescription: "Connect GB/T electric vehicles from BYD, NIO, XPeng and more to CCS2 charging stations. Enjoy convenient DC fast charging across the UAE and Europe.",
 
-  //   introData: {
-  //     title: "PlusX Portable EV Charger — Smart Charging for Home, Office & Fleets",
-  //     // buttonText: "Request Assistance",
-  //     // buttonText: "Download the app to required services",
-  //     // isDisplayButton: true,
-  //     // link: '#',
-  //     content: `The PlusX Portable EV Charger is a compact, powerful, and easy-to-use 7 kW AC charger designed for homes, apartments, villas, offices, commercial spaces, and fleet operations. Fully compatible with all GCC electric vehicles, it offers safe, and reliable charging with built-in protection against voltage, current, and temperature fluctuations. Its plug-and-charge design makes daily EV charging simple and convenient without complex installation. Ideal for EV owners and businesses looking for a dependable, portable solution, the PlusX Portable EV Charger delivers unmatched flexibility, universal compatibility, and performance for every charging need in the GCC.`,
-  //   }
-  //   ,
-  //   features: {
-  //     items: [
-  //       "Enables high-speed DC charging for CCS1 vehicles via CCS2 charging stations (supports up to 200A / 1000V depending on charger capacity)",
-  //       "Works with most CCS1-standard electric vehicles including models from Ford, Chevrolet, Kia, Hyundai (US spec), and others",
-  //       "Built-in overvoltage, overcurrent, and short-circuit protection ensuring safe and stable charging",
-  //       "High-grade flame-retardant materials and weather-resistant casing (IP54 or higher) for outdoor use",
-  //       "No setup or configuration required — simply connect the adapter to the CCS2 charger and plug into your CCS1 vehicle",
-  //       "Ideal for EV owners traveling between regions where CCS2 infrastructure is more common (e.g., Europe, Middle East, Asia)",
-  //       "Lightweight design for easy storage in your vehicle’s trunk or glove compartment",
-  //     ],
-  //     buttonText: "Specification",
-  //     buttonLink: "#",
-  //   },
-  // },
-  // {
-  //   id: "eva-004",
-  //   name: "CCS2 TO GBT",
-  //   slug: "CCS2 TO GBT".toLowerCase().replace(/\s+/g, "-"),
-  //   price: "3500 AED",
-  //   previousPrice: "4000 AED",
-  //   image: CCS2TOGBT,
-  //   description: "The PlusX Portable EV Charger is a powerful and compact charging solution designed for home, apartment, villa, office, commercial buildings, and fleet operations.",
-  //   compatible: "European/GCC spec to Chinese spec",
-  //   output: "AC 11 KW",
-  //   warrenty: "2 years warranty from the date of installation",
+    introData: {
+      title: "PlusX CCS2 TO GB/T Adapter",
+      // buttonText: "Request Assistance",
+      // buttonText: "Download the app to required services",
+      // isDisplayButton: true,
+      // link: '#',
+      // content: `The PlusX Portable EV Charger is a compact, powerful, and easy-to-use 7 kW AC charger designed for homes, apartments, villas, offices, commercial spaces, and fleet operations. Fully compatible with all GCC electric vehicles, it offers safe, and reliable charging with built-in protection against voltage, current, and temperature fluctuations. Its plug-and-charge design makes daily EV charging simple and convenient without complex installation. Ideal for EV owners and businesses looking for a dependable, portable solution, the PlusX Portable EV Charger delivers unmatched flexibility, universal compatibility, and performance for every charging need in the GCC.`,
+      content: `A highly compatible DC (Fast Charger) adapter for charging Chinese-imported electric vehicles at CCS2 stations. Works with all EVs equipped with a GB/T port, including VW, BMW, Mercedes, BYD, Nio, Xpeng, Chery, and more, making charging simple and reliable.`,
+    }
+    ,
+    features: {
+      items: [
+        "Supports high-power DC charging (up to 1000V / 250A, depending on charger and vehicle capacity) for efficient charging performance",
+        "Allows GB/T vehicles to use the more widely available CCS2 charging infrastructure in regions such as the UAE, Europe, and the Middle East",
+        "Built-in safeguards against overvoltage, overcurrent, overheat, and short circuits",
+        "IP54/IP55-rated construction for outdoor charging use; made with flame-retardant, high-impact materials for durability",
+        "No software or setup required - just connect the adapter between the CCS2 charger and your GB/T vehicle",
+        // "Lightweight and easy to carry, perfect for long-distance drivers and fleet operators",
+      ],
+      buttonText: "Specification",
+      buttonLink: "#",
+    },
+  },
+  {
+    id: "eva-005",
+    name: "CCS2 to NACS (Tesla) Adapter",
+    slug: "CCS2 to NACS Adapter".toLowerCase().replace(/\s+/g, "-"),
+    price: "950 AED",
+    previousPrice: "1000 AED",
+    image: NACSTOT2,
+    description: "Charge compatible Tesla vehicles at CCS2 stations with this NACS adapter, delivering high-power DC charging, reliable safety protection, and a durable, weather-resistant design for convenient charging.",
+    compatible: "Tesla Model 3/Y/S/X - GCC Spec to Tesla",
+    output: "AC 22 KW",
+    warrenty: "2 years warranty from the date of installation",
+    inStock: true,
+    metaTitle: "CCS2 to NACS Tesla Charging Adapter | PlusX Electric",
+    metaDescription: "Charge NACS-equipped Tesla vehicles at CCS2 stations with a DC fast charging adapter. Supports up to 250A/1000V with built-in safety protection.",
 
-  //   introData: {
-  //     title: "PlusX Portable EV Charger — Smart Charging for Home, Office & Fleets",
-  //     // buttonText: "Request Assistance",
-  //     // buttonText: "Download the app to required services",
-  //     // isDisplayButton: true,
-  //     // link: '#',
-  //     content: `The PlusX Portable EV Charger is a compact, powerful, and easy-to-use 7 kW AC charger designed for homes, apartments, villas, offices, commercial spaces, and fleet operations. Fully compatible with all GCC electric vehicles, it offers safe, and reliable charging with built-in protection against voltage, current, and temperature fluctuations. Its plug-and-charge design makes daily EV charging simple and convenient without complex installation. Ideal for EV owners and businesses looking for a dependable, portable solution, the PlusX Portable EV Charger delivers unmatched flexibility, universal compatibility, and performance for every charging need in the GCC.`,
-  //   }
-  //   ,
-  //   features: {
-  //     items: [
-  //       "Supports high-power DC charging (up to 1000V / 250A, depending on charger and vehicle capacity) for efficient charging performance",
-  //       "Allows GB/T vehicles to use the more widely available CCS2 charging infrastructure in regions such as the UAE, Europe, and the Middle East",
-  //       "Built-in safeguards against overvoltage, overcurrent, overheat, and short circuits",
-  //       "IP54/IP55-rated construction for outdoor charging use; made with flame-retardant, high-impact materials for durability",
-  //       "No software or setup required - just connect the adapter between the CCS2 charger and your GB/T vehicle",
-  //       "Lightweight and easy to carry, perfect for long-distance drivers and fleet operators",
-  //     ],
-  //     buttonText: "Specification",
-  //     buttonLink: "#",
-  //   },
-  // },
-  // {
-  //   id: "eva-005",
-  //   name: "CCS2 to NACS (Tesla) Adapter",
-  //   slug: "CCS2 to NACS (Tesla) Adapter".toLowerCase().replace(/\s+/g, "-"),
-  //   price: "950 AED",
-  //   previousPrice: "1000 AED",
-  //   image: NACSTOT2,
-  //   description: "The PlusX Portable EV Charger is a powerful and compact charging solution designed for home, apartment, villa, office, commercial buildings, and fleet operations.",
-  //   compatible: "Tesla Model 3/Y/S/X - GCC Spec to Tesla",
-  //   output: "AC 22 KW",
-  //   warrenty: "2 years warranty from the date of installation",
+    introData: {
+      title: "PlusX CCS2 to NACS (Tesla) Adapter",
+      // buttonText: "Request Assistance",
+      // buttonText: "Download the app to required services",
+      // isDisplayButton: true,
+      // link: '#',
+      content: `The CCS2 - NACS adapter allows Tesla vehicles with an NACS port to charge at CCS2 charging stations. It’s ideal for Tesla owners in regions where CCS2 infrastructure is common, such as Europe or the GCC. The adapter supports fast DC charging, ensuring a safe, reliable, and convenient connection between your Tesla and CCS2 chargers.`,
+    }
+    ,
+    features: {
+      items: [
+        "Provides high-power DC charging (up to 1000V / 250A, depending on charger and vehicle compatibility) for rapid charging at public CCS2 stations",
+        "Designed for Tesla vehicles equipped with NACS connectors, enabling use of CCS2 chargers commonly found across the UAE, Europe, and Asia",
+        "Equipped with overcurrent, overvoltage, overtemperature, and leakage protection systems to ensure safe and stable charging sessions",
+        "Durable, flame-retardant housing with IP54/IP55 protection rating for outdoor charging use",
+        "No configuration or updates needed - simply connect to the CCS2 charger and your Tesla vehicle",
+        // "Lightweight and easy to store; ideal for road trips or areas with mixed charging infrastructure",
+      ],
+      buttonText: "Specification",
+      buttonLink: "#",
+    },
+  },
+  {
+    id: "eva-006",
+    name: "Type 2 to Type 1 Adapter",
+    slug: "Type 2 to Type 1 Adapter".toLowerCase().replace(/\s+/g, "-"),
+    price: "469 AED",
+    previousPrice: "500 AED",
+    image: TYPE2TYPE1,
+    description: "Connect Type 1 electric vehicles to Type 2 AC charging stations with this compact adapter, offering dependable charging, essential safety protections, and convenient portability for everyday use.",
+    compatible: "American Specs to GCC/European Specs",
+    output: "DC 20 KW",
+    warrenty: "2 years warranty from the date of installation",
+    inStock: true,
+    metaTitle: "Type 1 to Type 2 EV Charging Adapter | PlusX Electric",
+    metaDescription: "Connect Type 1 electric vehicles to Type 2 AC charging stations with a portable adapter. Ideal for safe and convenient home, work and public charging.",
 
-  //   introData: {
-  //     title: "PlusX Portable EV Charger — Smart Charging for Home, Office & Fleets",
-  //     // buttonText: "Request Assistance",
-  //     // buttonText: "Download the app to required services",
-  //     // isDisplayButton: true,
-  //     // link: '#',
-  //     content: `The PlusX Portable EV Charger is a compact, powerful, and easy-to-use 7 kW AC charger designed for homes, apartments, villas, offices, commercial spaces, and fleet operations. Fully compatible with all GCC electric vehicles, it offers safe, and reliable charging with built-in protection against voltage, current, and temperature fluctuations. Its plug-and-charge design makes daily EV charging simple and convenient without complex installation. Ideal for EV owners and businesses looking for a dependable, portable solution, the PlusX Portable EV Charger delivers unmatched flexibility, universal compatibility, and performance for every charging need in the GCC.`,
-  //   }
-  //   ,
-  //   features: {
-  //     items: [
-  //       "Provides high-power DC charging (up to 1000V / 250A, depending on charger and vehicle compatibility) for rapid charging at public CCS2 stations",
-  //       "Designed for Tesla vehicles equipped with NACS connectors, enabling use of CCS2 chargers commonly found across the UAE, Europe, and Asia",
-  //       "Equipped with overcurrent, overvoltage, overtemperature, and leakage protection systems to ensure safe and stable charging sessions",
-  //       "Durable, flame-retardant housing with IP54/IP55 protection rating for outdoor charging use",
-  //       "No configuration or updates needed - simply connect to the CCS2 charger and your Tesla vehicle",
-  //       "Lightweight and easy to store; ideal for road trips or areas with mixed charging infrastructure",
-  //     ],
-  //     buttonText: "Specification",
-  //     buttonLink: "#",
-  //   },
-  // },
-  // {
-  //   id: "eva-006",
-  //   name: "Type 2 to Type 1 Adapter",
-  //   slug: "Type 2 to Type 1 Adapter".toLowerCase().replace(/\s+/g, "-"),
-  //   price: "469 AED",
-  //   previousPrice: "500 AED",
-  //   image: TYPE2TYPE1,
-  //   description: "The PlusX Portable EV Charger is a powerful and compact charging solution designed for home, apartment, villa, office, commercial buildings, and fleet operations.",
-  //   compatible: "American Specs to GCC/European Specs",
-  //   output: "DC 20 KW",
-  //   warrenty: "2 years warranty from the date of installation",
+    introData: {
+      title: "PlusX Type 2 to Type 1 Adapter",
+      // buttonText: "Request Assistance",
+      // buttonText: "Download the app to required services",
+      // isDisplayButton: true,
+      // link: '#',
+      content: `This adapter allows EVs with a Type 1 (SAE J1772) charging port to connect to Type 2 AC charging stations. Perfect for EV owners in regions where Type 2 chargers are standard, it provides a safe and reliable connection for home, work, or public charging. The adapter supports standard AC charging.`,
+    }
+    ,
+    features: {
+      items: [
+        "Supports single-phase AC charging, ideal for public and home charging points",
+        "Enables EVs with Type 1 inlets to connect to Type 2 sockets commonly found across the UAE, Europe, and Asia",
+        "Equipped with protection features for overcurrent, overvoltage, and overheating to ensure safe charging",
+        "Portable design makes it easy to carry and store in your EV for daily use or travel",
+        // "Built from flame-retardant, high-strength materials with IP54/IP55 protection for outdoor use",
+        // "No configuration or installation required - simply plug the adapter between the charger and the vehicle",
+      ],
+      buttonText: "Specification",
+      buttonLink: "#",
+    },
+  },
+  {
+    id: "eva-007",
+    name: "Type 2 to Type 2 (GB/T) Adapter",
+    slug: "Type 2 to Type 2 Adapter".toLowerCase().replace(/\s+/g, "-"),
+    price: "600 AED",
+    previousPrice: "1000 AED",
+    image: T2T2,
+    description: "A versatile Type 2 adapter designed for convenient AC charging, supporting single-phase and three-phase power while offering reliable safety protection and a compact, travel-friendly design.",
+    compatible: "Chinese Spec to GCC/European Spec",
+    output: "DC 30 KW",
+    warrenty: "2 years warranty from the date of installation",
+    inStock: true,
+    metaTitle: "Type 2 to Type 2 (GB/T) EV Charging Adapter | PlusX Electric",
+    metaDescription: "Connect GB/T electric vehicles to Type 2 AC charging stations with a compact adapter. Supports up to 22kW charging with built-in safety protection.",
 
-  //   introData: {
-  //     title: "PlusX Portable EV Charger — Smart Charging for Home, Office & Fleets",
-  //     // buttonText: "Request Assistance",
-  //     // buttonText: "Download the app to required services",
-  //     // isDisplayButton: true,
-  //     // link: '#',
-  //     content: `The PlusX Portable EV Charger is a compact, powerful, and easy-to-use 7 kW AC charger designed for homes, apartments, villas, offices, commercial spaces, and fleet operations. Fully compatible with all GCC electric vehicles, it offers safe, and reliable charging with built-in protection against voltage, current, and temperature fluctuations. Its plug-and-charge design makes daily EV charging simple and convenient without complex installation. Ideal for EV owners and businesses looking for a dependable, portable solution, the PlusX Portable EV Charger delivers unmatched flexibility, universal compatibility, and performance for every charging need in the GCC.`,
-  //   }
-  //   ,
-  //   features: {
-  //     items: [
-  //       "Supports single-phase AC charging up to 7.4kW (230V, 32A), ideal for public and home charging points",
-  //       "Enables EVs with Type 1 inlets to connect to Type 2 sockets commonly found across the UAE, Europe, and Asia",
-  //       "Equipped with protection features for overcurrent, overvoltage, and overheating to ensure safe charging",
-  //       "Built from flame-retardant, high-strength materials with IP54/IP55 protection for outdoor use",
-  //       "No configuration or installation required - simply plug the adapter between the charger and the vehicle",
-  //       "Portable design makes it easy to carry and store in your EV for daily use or travel",
-  //     ],
-  //     buttonText: "Specification",
-  //     buttonLink: "#",
-  //   },
-  // },
-  // {
-  //   id: "eva-007",
-  //   name: "Type 2 to Type 2 (GB/T) Adapter",
-  //   slug: "Type 2 to Type 2 (GB/T) Adapter".toLowerCase().replace(/\s+/g, "-"),
-  //   price: "600 AED",
-  //   previousPrice: "1000 AED",
-  //   image: T2T2,
-  //   description: "The PlusX Portable EV Charger is a powerful and compact charging solution designed for home, apartment, villa, office, commercial buildings, and fleet operations.",
-  //   compatible: "Chinese Spec to GCC/European Spec",
-  //   output: "DC 30 KW",
-  //   warrenty: "2 years warranty from the date of installation",
-
-  //   introData: {
-  //     title: "PlusX Portable EV Charger — Smart Charging for Home, Office & Fleets",
-  //     // buttonText: "Request Assistance",
-  //     // buttonText: "Download the app to required services",
-  //     // isDisplayButton: true,
-  //     // link: '#',
-  //     content: `The PlusX Portable EV Charger is a compact, powerful, and easy-to-use 7 kW AC charger designed for homes, apartments, villas, offices, commercial spaces, and fleet operations. Fully compatible with all GCC electric vehicles, it offers safe, and reliable charging with built-in protection against voltage, current, and temperature fluctuations. Its plug-and-charge design makes daily EV charging simple and convenient without complex installation. Ideal for EV owners and businesses looking for a dependable, portable solution, the PlusX Portable EV Charger delivers unmatched flexibility, universal compatibility, and performance for every charging need in the GCC.`,
-  //   }
-  //   ,
-  //   features: {
-  //     items: [
-  //       "Enables single-phase or three-phase AC charging (up to 7.4kW / 22kW depending on model and charger capacity)",
-  //       "Connects GB/T vehicles to widely available Type 2 chargers across the UAE, Europe, and other global regions",
-  //       "Built-in protection against overvoltage, overcurrent, overheating, and leakage for maximum safety",
-  //       "Durable construction using flame-retardant, impact-resistant materials with IP54/IP55 protection rating for outdoor use",
-  //       "No setup or software required - simply connect the adapter to the Type 2 charger and your GB/T vehicle",
-  //       "Compact design makes it easy to store in your vehicle for everyday or travel use",
-  //     ],
-  //     buttonText: "Specification",
-  //     buttonLink: "#",
-  //   },
-  // },
+    introData: {
+      title: "PlusX Type 2 to Type 2 (GB/T) Adapter",
+      // buttonText: "Request Assistance",
+      // buttonText: "Download the app to required services",
+      // isDisplayButton: true,
+      // link: '#',
+      content: `This adapter allows electric vehicles with a Type 2 charging port to connect seamlessly to Type 2 AC charging stations. Ideal for regions where Type 2 infrastructure is standard, it ensures a safe, reliable, and convenient connection for home, work, or public charging. Compact and easy to use, it’s perfect for extending charging compatibility without any hassle.`,
+    }
+    ,
+    features: {
+      items: [
+        "Enables single-phase or three-phase AC charging (up to 7.4kW / 22kW depending on model and charger capacity)",
+        "Connects GB/T vehicles to widely available Type 2 chargers across the UAE, Europe, and other global regions",
+        "Built-in protection against overvoltage, overcurrent, overheating, and leakage for maximum safety",
+        "Compact design makes it easy to store in your vehicle for everyday or travel use",
+        // "Durable construction using flame-retardant, impact-resistant materials with IP54/IP55 protection rating for outdoor use",
+        // "No setup or software required - simply connect the adapter to the Type 2 charger and your GB/T vehicle",
+      ],
+      buttonText: "Specification",
+      buttonLink: "#",
+    },
+  },
 ];
 
 

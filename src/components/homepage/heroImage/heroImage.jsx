@@ -8,7 +8,7 @@ function HeroImage() {
         <div className={style.bannerImage}>
           <div className={style.bannerContent}>
             <h1><span className={style.primaryText}>Book EV Charging Service in</span><br /><span className={style.secondaryText}>Dubai Anytime, Anywhere</span></h1>
-            <CTAButton className={style.downloadButton} text="Download Now" handler="appRedirect" />
+            {/* <CTAButton className={style.downloadButton} text="Download Now" handler="appRedirect" /> */}
           </div>
         </div>
       </section>
