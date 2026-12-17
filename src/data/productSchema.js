@@ -188,6 +188,130 @@ export const productSchema = [
   {
     "@context": "https://schema.org/",
     "@type": "Product",
+    name: "Wall Charger AC 11kW – Ultra Series",
+    description: "Experience smart, efficient, and convenient EV charging with the PlusX Electric 11kW Ultra Series AC Wall Charger. Designed for residential and commercial use, this single- phase charger delivers up to 11kW of charging power. It features a 4.3-inch LCD display, PIN/RFID authentication, and Wi-Fi, 4G, and LAN connectivity for seamless charging management. With an IP54-rated enclosure and built-in overvoltage protection, it offers a reliable and user-friendly charging experience.",
+    brand: {
+      "@type": "Brand",
+      name: "PlusX Electric",
+    },
+    url: "https://plusxelectric.com/ev-charger-installation-uae/11kw-ac-wall-charger-ultra-series",
+    sku: "evc-004",
+    offers: {
+      "@type": "Offer",
+      url: "https://plusxelectric.com/ev-charger-installation-uae/11kw-ac-wall-charger-ultra-series",
+      priceCurrency: "AED",
+      price: "1799",
+      priceValidUntil: "REPLACE_WITH_DATE",
+      availability: "https://schema.org/InStock",
+      itemCondition: "https://schema.org/NewCondition",
+      hasMerchantReturnPolicy: {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "AE",
+      }
+    },
+    additionalProperty: [
+      {
+        "@type": "PropertyValue",
+        name: "Output Power",
+        value: "AC 11 kW",
+      },
+      {
+        "@type": "PropertyValue",
+        name: "Compatibility",
+        value: "Works with all EVs (GCC compatible)",
+      },
+      {
+        "@type": "PropertyValue",
+        name: "Warranty",
+        value: "3 years from date of installation",
+      },
+      // {
+      //   "@type": "PropertyValue",
+      //   name: "Ingress Protection",
+      //   value: "IP54*",
+      // },
+      // {
+      //   "@type": "PropertyValue",
+      //   name: "Leakage Protection",
+      //   value: "Type B (RCD 30mA AC + 6mA DC)",
+      // },
+      // {
+      //   "@type": "PropertyValue",
+      //   name: "Connector Type",
+      //   value: "Type 2, EN62196",
+      // },
+      // {
+      //   "@type": "PropertyValue",
+      //   name: "Start Modes",
+      //   value: "Card swipe, plug & play",
+      // },
+    ],
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    name: "Wall Charger AC 22kW – Ultra Series",
+    description: "Experience smart, efficient, and convenient EV charging with the PlusX Electric 22kW Ultra Series AC Wall Charger. Designed for residential and commercial use, this single- phase charger delivers up to 22kW of charging power. It features a 4.3-inch LCD display, PIN/RFID authentication, and Wi-Fi, 4G, and LAN connectivity for seamless charging management. With an IP54-rated enclosure and built-in overvoltage protection, it offers a reliable and user-friendly charging experience.",
+    brand: {
+      "@type": "Brand",
+      name: "PlusX Electric",
+    },
+    url: "https://plusxelectric.com/ev-charger-installation-uae/22kw-ac-wall-charger-ultra-series",
+    sku: "evc-005",
+    offers: {
+      "@type": "Offer",
+      url: "https://plusxelectric.com/ev-charger-installation-uae/22kw-ac-wall-charger-ultra-series",
+      priceCurrency: "AED",
+      price: "2499",
+      priceValidUntil: "REPLACE_WITH_DATE",
+      availability: "https://schema.org/InStock",
+      itemCondition: "https://schema.org/NewCondition",
+      hasMerchantReturnPolicy: {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "AE",
+      }
+    },
+    additionalProperty: [
+      {
+        "@type": "PropertyValue",
+        name: "Output Power",
+        value: "AC 22 kW",
+      },
+      {
+        "@type": "PropertyValue",
+        name: "Compatibility",
+        value: "Works with all EVs (GCC compatible)",
+      },
+      {
+        "@type": "PropertyValue",
+        name: "Warranty",
+        value: "3 years from date of installation",
+      },
+      // {
+      //   "@type": "PropertyValue",
+      //   name: "Ingress Protection",
+      //   value: "IP54*",
+      // },
+      // {
+      //   "@type": "PropertyValue",
+      //   name: "Leakage Protection",
+      //   value: "Type B (RCD 30mA AC + 6mA DC)",
+      // },
+      // {
+      //   "@type": "PropertyValue",
+      //   name: "Connector Type",
+      //   value: "Type 2, EN62196",
+      // },
+      // {
+      //   "@type": "PropertyValue",
+      //   name: "Start Modes",
+      //   value: "Card swipe, plug & play",
+      // },
+    ],
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "Product",
     name: "PlusX Wall Charger AC 7kW – Type 2",
     description: "The PlusX Wall Charger AC 7kW – Type 2 is a reliable, easy-to-use EV wall charger designed for seamless charging at home or the workplace. Built with a durable Type 2 cable and clear LED indicator lights, it includes leakage protection, overcurrent control, surge protection, and temperature safeguards for a stable charging experience.",
     brand: {
@@ -195,7 +319,7 @@ export const productSchema = [
       name: "PlusX Electric",
     },
     url: "https://plusxelectric.com/ev-charger-installation-uae/ac-dc-ev-chargers/wall-charger-ac-7kw",
-    sku: "evc-004",
+    sku: "evc-006",
     offers: {
       "@type": "Offer",
       url: "https://plusxelectric.com/ev-charger-installation-uae/ac-dc-ev-chargers/wall-charger-ac-7kw",
@@ -257,7 +381,7 @@ export const productSchema = [
       name: "PlusX Electric",
     },
     url: "https://plusxelectric.com/ev-charger-installation-uae/ac-dc-ev-chargers/wall-charger-ac-11kw",
-    sku: "evc-005",
+    sku: "evc-007",
     offers: {
       "@type": "Offer",
       url: "https://plusxelectric.com/ev-charger-installation-uae/ac-dc-ev-chargers/wall-charger-ac-11kw",
@@ -319,7 +443,7 @@ export const productSchema = [
       name: "PlusX Electric",
     },
     url: "https://plusxelectric.com/ev-charger-installation-uae/ac-dc-ev-chargers/wall-charger-ac-22kw",
-    sku: "evc-006",
+    sku: "evc-008",
     offers: {
       "@type": "Offer",
       url: "https://plusxelectric.com/ev-charger-installation-uae/ac-dc-ev-chargers/wall-charger-ac-22kw",
@@ -381,7 +505,7 @@ export const productSchema = [
       name: "PlusX Electric",
     },
     url: "https://plusxelectric.com/ev-charger-installation-uae/ac-dc-ev-chargers/movable-charger-dc-20kw",
-    sku: "evc-007",
+    sku: "evc-009",
     offers: {
       "@type": "Offer",
       url: "https://plusxelectric.com/ev-charger-installation-uae/ac-dc-ev-chargers/movable-charger-dc-20kw",
@@ -443,7 +567,7 @@ export const productSchema = [
       name: "PlusX Electric",
     },
     url: "https://plusxelectric.com/ev-charger-installation-uae/ac-dc-ev-chargers/movable-charger-dc-30kw",
-    sku: "evc-008",
+    sku: "evc-010",
     offers: {
       "@type": "Offer",
       url: "https://plusxelectric.com/ev-charger-installation-uae/ac-dc-ev-chargers/movable-charger-dc-30kw",
@@ -505,7 +629,7 @@ export const productSchema = [
       name: "PlusX Electric",
     },
     url: "https://plusxelectric.com/ev-charger-installation-uae/ac-dc-ev-chargers/wallbox-charger-dc-20kw",
-    sku: "evc-009",
+    sku: "evc-011",
     offers: {
       "@type": "Offer",
       url: "https://plusxelectric.com/ev-charger-installation-uae/ac-dc-ev-chargers/wallbox-charger-dc-20kw",
@@ -567,7 +691,7 @@ export const productSchema = [
       name: "PlusX Electric",
     },
     url: "https://plusxelectric.com/ev-charger-installation-uae/ac-dc-ev-chargers/wallbox-charger-dc-30kw",
-    sku: "evc-010",
+    sku: "evc-012",
     offers: {
       "@type": "Offer",
       url: "https://plusxelectric.com/ev-charger-installation-uae/ac-dc-ev-chargers/wallbox-charger-dc-30kw",
@@ -629,7 +753,7 @@ export const productSchema = [
       name: "PlusX Electric",
     },
     url: "https://plusxelectric.com/ev-charger-installation-uae/ac-dc-ev-chargers/high-power-dc-60kw",
-    sku: "evc-011",
+    sku: "evc-013",
     offers: {
       "@type": "Offer",
       url: "https://plusxelectric.com/ev-charger-installation-uae/ac-dc-ev-chargers/high-power-dc-60kw",
@@ -691,7 +815,7 @@ export const productSchema = [
       name: "PlusX Electric",
     },
     url: "https://plusxelectric.com/ev-charger-installation-uae/ac-dc-ev-chargers/high-power-dc-120kw",
-    sku: "evc-012",
+    sku: "evc-014",
     offers: {
       "@type": "Offer",
       url: "https://plusxelectric.com/ev-charger-installation-uae/ac-dc-ev-chargers/high-power-dc-120kw",
