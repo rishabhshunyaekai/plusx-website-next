@@ -9,8 +9,8 @@ function PlusxBusinessHeroImage() {
         <div className={`grid grid-col-1 h-100 md:h-87 items-center`}>
           <Animated className={style.textWrapper} animation="fade" easing="ease-in" duration={1000}>
               <span>
-                <p className={style.secondaryText}>Your Business</p>
-                <p className={style.normalText}>EV Charging Partner from</p>
+                {/* <p className={style.secondaryText}>Your Business</p> */}
+                <p className={style.normalText}>Your EV Charging Partner from</p>
               </span>
               <h1 className={`${style.highlightedText}`}>Consulting to Maintenance</h1>
             {/* <div className={`${style.buttonContainer}`}>

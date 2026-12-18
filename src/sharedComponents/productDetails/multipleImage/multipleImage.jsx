@@ -140,7 +140,7 @@ return (
       <div className={`container ${styles.container}`}>
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
           <div className={styles.productImage}>
-            <Image src={product.image} alt="Product" width={470} height={470} />
+            <Image src={product.image} alt={product.altTag || "PlusX Electric"} width={470} height={470} />
           </div>
 
           <Animated className={`${styles.productText}`} animation="fade" easing="ease-in" duration={1000}>

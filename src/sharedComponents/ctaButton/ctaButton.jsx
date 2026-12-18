@@ -16,6 +16,7 @@ function CTAButton({ className, text, handler }) {
       case "scrollToCarService"             : scrollToSpecificSectionViaID("carServices");              break;
       case "scrollToCarServiceForm"         : scrollToSpecificSectionViaID("getAQuoteForm", true);      break;
       case "callNowRSA"                     : window.location.href = "tel:+971543061473";               break;
+      case "callNowPOD"                     : window.location.href = "tel:+971542796424";               break;
       default:                                                                                          break;
     }
   };

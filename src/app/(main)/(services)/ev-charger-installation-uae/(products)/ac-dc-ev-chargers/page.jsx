@@ -38,7 +38,7 @@ const categorySchema = {
   "mainEntity"        : {
     "@type"           : "ItemList",
     "name"            : "AC and DC EV Chargers",
-    "numberOfItems"   : 11,
+    "numberOfItems"   : 14,
     "itemListElement" : [
       {
         "@type"   : "ListItem",
@@ -55,54 +55,72 @@ const categorySchema = {
       {
         "@type"   : "ListItem",
         "position": 3,
+        "url"     : `${BASE_URL}/ev-charger-installation-uae/ac-dc-ev-chargers/7kw-ac-wall-charger-ultra-series`,
+        "name"    : "Wall Charger AC 7kW – Ultra Series"
+      },
+      {
+        "@type"   : "ListItem",
+        "position": 4,
+        "url"     : `${BASE_URL}/ev-charger-installation-uae/ac-dc-ev-chargers/11kw-ac-wall-charger-ultra-series`,
+        "name"    : "Wall Charger AC 11kW – Ultra Series"
+      },
+      {
+        "@type"   : "ListItem",
+        "position": 5,
+        "url"     : `${BASE_URL}/ev-charger-installation-uae/ac-dc-ev-chargers/22kw-ac-wall-charger-ultra-series`,
+        "name"    : "Wall Charger AC 22kW – Ultra Series"
+      },
+      {
+        "@type"   : "ListItem",
+        "position": 6,
         "url"     : `${BASE_URL}/ev-charger-installation-uae/ac-dc-ev-chargers/wall-charger-ac-7kw`,
         "name"    : "Wall Charger AC 7kW"
       },
       {
         "@type"   : "ListItem",
-        "position": 4,
+        "position": 7,
         "url"     : `${BASE_URL}/ev-charger-installation-uae/ac-dc-ev-chargers/wall-charger-ac-11kw`,
         "name"    : "Wall Charger AC 11kW"
       },
       {
         "@type"   : "ListItem",
-        "position": 5,
+        "position": 8,
         "url"     : `${BASE_URL}/ev-charger-installation-uae/ac-dc-ev-chargers/wall-charger-ac-22kw`,
         "name"    : "Wall Charger AC 22kW"
       },
       {
         "@type"   : "ListItem",
-        "position": 6,
+        "position": 9,
         "url"     : `${BASE_URL}/ev-charger-installation-uae/ac-dc-ev-chargers/movable-charger-dc-20kw`,
         "name"    : "Movable Charger DC 20kW"
       },
       {
         "@type"   : "ListItem",
-        "position": 7,
+        "position": 10,
         "url"     : `${BASE_URL}/ev-charger-installation-uae/ac-dc-ev-chargers/movable-charger-dc-30kw`,
         "name"    : "Movable Charger DC 30kW"
       },
       {
         "@type"   : "ListItem",
-        "position": 8,
+        "position": 11,
         "url"     : `${BASE_URL}/ev-charger-installation-uae/ac-dc-ev-chargers/wallbox-charger-dc-20kw`,
         "name"    : "Wallbox Charger DC 20kW"
       },
       {
         "@type"   : "ListItem",
-        "position": 9,
+        "position": 12,
         "url"     : `${BASE_URL}/ev-charger-installation-uae/ac-dc-ev-chargers/wallbox-charger-dc-30kw`,
         "name"    : "Wallbox Charger DC 30kW"
       },
       {
         "@type"   : "ListItem",
-        "position": 10,
+        "position": 13,
         "url"     : `${BASE_URL}/ev-charger-installation-uae/ac-dc-ev-chargers/high-power-dc-60kw`,
         "name"    : "High Power DC 60kW"
       },
       {
         "@type"   : "ListItem",
-        "position": 11,
+        "position": 14,
         "url"     : `${BASE_URL}/ev-charger-installation-uae/ac-dc-ev-chargers/high-power-dc-120kw`,
         "name"    : "High Power DC 120kW"
       }

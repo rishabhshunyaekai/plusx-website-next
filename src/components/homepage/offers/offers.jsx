@@ -1,12 +1,13 @@
-import Offer1         from "@/assets/images/homepage/Plusx_electric_pickup&dropoff_service_offer_image.webp";
+// import Offer1         from "@/assets/images/homepage/Plusx_electric_pickup&dropoff_service_offer_image.webp";
+import Offer1         from "@/assets/images/homepage/Plusx_electric_ev_breakdown_offer_image.webp";
 import Offer2         from "@/assets/images/homepage/Plusx_electric_power_pod_service_offer_image.webp";
 import ServicesOffer  from "@/sharedComponents/servicesOffer/servicesOffer";
 
 const offers = [
   {
     image : Offer1,
-    alt   : "PlusX Electric Pickup and Dropoff charging service offer",
-    link  : "/ev-pickup-dropoff-charging-service",
+    alt   : "PlusX Electric EV Breakdown service offer",
+    link  : "/ev-breakdown-assistance",
   },
   {
     image : Offer2,

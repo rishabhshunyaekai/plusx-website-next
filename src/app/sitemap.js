@@ -13,12 +13,12 @@ export default function sitemap() {
       changeFrequency : "weekly",
       priority        : 0.9,
     },
-    {
-      url             : `${baseUrl}ev-pickup-dropoff-charging-service`,
-      lastModified    : new Date("2026-08-06T05:44:30+01:00"),
-      changeFrequency : "weekly",
-      priority        : 0.9,
-    },
+    // {
+    //   url             : `${baseUrl}ev-pickup-dropoff-charging-service`,
+    //   lastModified    : new Date("2026-08-06T05:44:30+01:00"),
+    //   changeFrequency : "weekly",
+    //   priority        : 0.9,
+    // },
     {
       url             : `${baseUrl}public-ev-charging-stations`,
       lastModified    : new Date("2026-08-06T05:44:30+01:00"),
@@ -121,6 +121,12 @@ export default function sitemap() {
     {
       url             : `${baseUrl}ev-charger-installation-uae/ac-dc-ev-chargers/11kw-ac-wall-charger-ultra-series`,
       lastModified    : new Date("2026-12-16T05:44:30+01:00"),
+      changeFrequency : "weekly",
+      priority        : 0.9,
+    },
+    {
+      url             : `${baseUrl}ev-charger-installation-uae/ac-dc-ev-chargers/22kw-ac-wall-charger-ultra-series`,
+      lastModified    : new Date("2026-12-18T05:44:30+01:00"),
       changeFrequency : "weekly",
       priority        : 0.9,
     },
