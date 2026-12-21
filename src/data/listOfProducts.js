@@ -646,10 +646,10 @@ export const accessories = [
     warrenty: "3 years warranty from the date of installation",
     inStock: true,
     metaTitle: "Wall Mount Bracket for Portable EV Charger | PlusX Electric",
-    metaDescription: "PlusX Wall Mount Bracket—secure, durable wall holder for portable EV chargers. Keeps charging setups organized and protected in homes, villas, offices, and commercial spaces.",
+    metaDescription: "Wall mount bracket for portable EV chargers in the UAE. Keeps your charger and cable off the floor, tidy and protected. Now AED 30.",
 
     introData: {
-      title: "PlusX Wall Mount Bracket – Secure Holder for Portable EV Chargers",
+      title: "Wall Mount Bracket for Portable EV Chargers",
       // buttonText: "Request Assistance",
       // buttonText: "Download the app to required services",
       // isDisplayButton: true,
@@ -667,6 +667,56 @@ export const accessories = [
       buttonText: "Specification",
       buttonLink: "#",
     },
+    // table: {
+    //   type: "table",
+    //   title: "Features",
+    //   columns: [ "Feature", "AC Charger", "DC Charger" ],
+    //   rows: [
+    //     [
+    //       "Connector Type",
+    //       "Type 2",
+    //       "CCS2 (common in UAE)"
+    //     ],
+    //     [
+    //       "Charging Speed",
+    //       "3.7 kW – 11 kW",
+    //       "50 kW+"
+    //     ],
+    //   ]
+    // },
+    faq: {
+      type: "faq",
+      schema :{
+        "@context"  : "https://schema.org",
+        "@type"     : "FAQPage",
+        mainEntity: [
+          {
+            "@type" : "Question",
+            "name"  : "What is a wall mount bracket for a portable EV charger?",
+            "acceptedAnswer": {
+                "@type" : "Answer",
+                "text"  : "It is a wall holder that stores your portable EV charger and its cable in one place, so they stay tidy and off the floor."
+            }
+          },
+          {
+            "@type" : "Question",
+            "name"  : "Where can I use the bracket?",
+            "acceptedAnswer": {
+                "@type" : "Answer",
+                "text"  : "At home, in a villa garage, at the office or in commercial parking, any wall near where you charge."
+            }
+          },
+          {
+            "@type" : "Question",
+            "name"  : "How much does it cost?",
+            "acceptedAnswer": {
+                "@type" : "Answer",
+                "text"  : `AED 30 at PlusX Electric, with support across the UAE.`
+            }
+          }
+        ]
+      }
+    }
   },
   {
     id: "eva-002",
@@ -676,7 +726,7 @@ export const accessories = [
     previousPrice: "200 AED",
     image: Bag,
     altTag: "PlusX waterproof carry bag with a portable EV charger and cable inside",
-    description: "A durable, waterproof carry bag designed to protect and store your portable EV charger. Offers safe, convenient transport with premium materials, secure closure, and an easy-carry handle.",
+    description: "A waterproof bag that keeps your portable EV charger, cable and adapters clean, dry and organised. Zip it, grab the handle and keep it in the boot.",
     compatible: "Portable EV Charger 7KW & 11KW",
     output: "AC 11 KW",
     warrenty: "3 years warranty from the date of installation",
@@ -685,21 +735,58 @@ export const accessories = [
     metaDescription: "Waterproof carry bag for portable EV chargers. Protects from dust, moisture and scratches, with a zip and handle. Now AED 150 in the UAE.",
 
     introData: {
-      title: "PlusX Carry Bag – Waterproof Storage Bag for Portable EV Chargers",
+      title: "Waterproof Carry Bag for Portable EV Chargers",
       // buttonText: "Request Assistance",
       // buttonText: "Download the app to required services",
       // isDisplayButton: true,
       // link: '#',
-      content: `The PlusX Carry Bag for Portable EV Charger is a premium, waterproof storage and travel solution designed to protect your charger wherever you go. Crafted from durable, high-quality materials, it keeps your portable EV charger safe from dust, moisture, scratches, and everyday wear.`,
-      content2: `With its spacious interior, secure zipper closure, and easy-carry handle, this bag ensures hassle-free transport and organized storage—whether at home, in your vehicle, or on the move. Perfect for EV owners who want convenience, protection, and long-lasting durability for their portable EV charging equipment.`,
+      content: `The PlusX Carry Bag is a waterproof storage and travel case for portable EV chargers. It protects your charger from dust, moisture, scratches and everyday wear, which matters on dusty UAE roads.`,
+      content2: `The spacious interior fits the charger and its cable, a secure zip keeps everything inside, and the handle makes it easy to carry. Use it at home, in the car or on the go. Need the charger itself? See the portable EV chargers on our AC & DC EV Chargers page.`,
     },
     features: {
       items: [
-        "Premium storage and transport solution for your portable EV charger, ensuring convenience and protection on the go",
+        "Waterproof material",
+        "Protects against dust, moisture, scratches and wear",
+        "Spacious interior for the charger and cable",
+        "Secure zip closure",
+        "Easy-carry handle",
       ],
       buttonText: "Specification",
       buttonLink: "#",
     },
+    faq: {
+      type: "faq",
+      schema :{
+        "@context"  : "https://schema.org",
+        "@type"     : "FAQPage",
+        mainEntity: [
+          {
+            "@type" : "Question",
+            "name"  : "Why do I need a carry bag for my portable EV charger?",
+            "acceptedAnswer": {
+                "@type" : "Answer",
+                "text"  : "It keeps the charger and cable clean, dry and protected from dust and scratches, and stops the cable tangling in your boot."
+            }
+          },
+          {
+            "@type" : "Question",
+            "name"  : "Is the PlusX carry bag waterproof?",
+            "acceptedAnswer": {
+                "@type" : "Answer",
+                "text"  : "Yes. It is made from waterproof material to protect against moisture."
+            }
+          },
+          {
+            "@type" : "Question",
+            "name"  : "How much does it cost?",
+            "acceptedAnswer": {
+                "@type" : "Answer",
+                "text"  : `AED 150 at PlusX Electric.`
+            }
+          }
+        ]
+      }
+    }
   },
   {
     id: "eva-003",
@@ -709,7 +796,7 @@ export const accessories = [
     previousPrice: "1499 AED",
     image: CCS2CCS1,
     altTag: "PlusX CCS2 to CCS1 DC fast charging adapter",
-    description: "Connect US-standard CCS1 electric vehicles to CCS2 charging stations across the GCC and Europe, enabling convenient, reliable, and fast DC charging.",
+    description: "Charge a US-spec EV with a CCS1 port at CCS2 DC fast chargers in the UAE. Plug and charge, no setup needed.",
     compatible: "European/GCC spec to American spec",
     output: "AC 7 KW",
     warrenty: "2 years warranty from the date of installation",
@@ -718,27 +805,108 @@ export const accessories = [
     metaDescription: "Charge US-spec CCS1 EVs at CCS2 fast chargers in the UAE. Up to 200A / 1000V DC, IP54+, built-in safety protection. Now AED 1,100.",
 
     introData: {
-      title: "PlusX CCS2 to CCS1 Adapter",
+      title: "CCS2 to CCS1 Adapter for US-Spec EVs",
       // buttonText: "Request Assistance",
       // buttonText: "Download the app to required services",
       // isDisplayButton: true,
       // link: '#',
-      content: `This adapter lets electric vehicles with a US-standard CCS1 charging port connect to European-standard CCS2 charging stations. Perfect for charging US-spec EVs in regions that mainly use CCS2, such as the GCC or Europe. It supports fast DC charging, making it convenient for quick and reliable charging.`,
+      content: `Most DC fast chargers in the UAE, the wider GCC and Europe use the CCS2 connector. US-spec EVs have a CCS1 port, so they cannot plug in directly. The PlusX CCS2 to CCS1 Adapter fixes this: it lets your CCS1 car use CCS2 fast chargers.`,
+      content2: `There is nothing to set up. Connect the adapter to the charger’s CCS2 cable, plug it into your car and start charging. It is light enough to keep in the boot or glovebox.`,
     }
     ,
-    features: {
-      items: [
-        "Enables high-speed DC charging for CCS1 vehicles via CCS2 charging stations (supports up to 200A / 1000V depending on charger capacity)",
-        "Works with most CCS1-standard electric vehicles including models from Ford, Chevrolet, Kia, Hyundai (US spec), and others",
-        "Built-in overvoltage, overcurrent, and short-circuit protection ensuring safe and stable charging",
-        "High-grade flame-retardant materials and weather-resistant casing (IP54 or higher) for outdoor use",
-        "No setup or configuration required — simply connect the adapter to the CCS2 charger and plug into your CCS1 vehicle",
-        "Ideal for EV owners traveling between regions where CCS2 infrastructure is more common (e.g., Europe, Middle East, Asia)",
-        "Lightweight design for easy storage in your vehicle’s trunk or glove compartment",
-      ],
-      buttonText: "Specification",
-      buttonLink: "#",
+    // features: {
+    //   items: [
+    //     "Enables high-speed DC charging for CCS1 vehicles via CCS2 charging stations (supports up to 200A / 1000V depending on charger capacity)",
+    //     "Works with most CCS1-standard electric vehicles including models from Ford, Chevrolet, Kia, Hyundai (US spec), and others",
+    //     "Built-in overvoltage, overcurrent, and short-circuit protection ensuring safe and stable charging",
+    //     "High-grade flame-retardant materials and weather-resistant casing (IP54 or higher) for outdoor use",
+    //     "No setup or configuration required — simply connect the adapter to the CCS2 charger and plug into your CCS1 vehicle",
+    //     "Ideal for EV owners traveling between regions where CCS2 infrastructure is more common (e.g., Europe, Middle East, Asia)",
+    //     "Lightweight design for easy storage in your vehicle’s trunk or glove compartment",
+    //   ],
+    //   buttonText: "Specification",
+    //   buttonLink: "#",
+    // },
+    table: {
+      type: "table",
+      title: "Features",
+      columns: [ "Spec", "Value" ],
+      rows: [
+        [
+          "Station side",
+          "CCS2 (DC)",
+        ],
+        [
+          "Car side",
+          "CCS1",
+        ],
+        [
+          "Max current",
+          "Up to 200A, depending on the charger",
+        ],
+        [
+          "Max voltage",
+          "Up to 1000V DC",
+        ],
+        [
+          "Protection",
+          "Overvoltage, overcurrent, short circuit",
+        ],
+        [
+          "Weather rating",
+          "IP54 or higher",
+        ],
+        [
+          "Housing",
+          "Flame-retardant, weather-resistant",
+        ],
+        [
+          "Setup",
+          "None: plug and charge",
+        ],
+      ]
     },
+    faq: {
+      type: "faq",
+      schema :{
+        "@context"  : "https://schema.org",
+        "@type"     : "FAQPage",
+        mainEntity: [
+          {
+            "@type" : "Question",
+            "name"  : "Can a US-spec EV use fast chargers in the UAE? ",
+            "acceptedAnswer": {
+                "@type" : "Answer",
+                "text"  : " Yes. With a CCS2 to CCS1 adapter, a US-spec EV with a CCS1 port can use CCS2 DC fast chargers in the UAE."
+            }
+          },
+          {
+            "@type" : "Question",
+            "name"  : "Which cars does the CCS2 to CCS1 adapter work with?",
+            "acceptedAnswer": {
+                "@type" : "Answer",
+                "text"  : "Most cars with a CCS1 port, such as US-spec Ford, Chevrolet, Kia and Hyundai models."
+            }
+          },
+          {
+            "@type" : "Question",
+            "name"  : "How fast can I charge with it?",
+            "acceptedAnswer": {
+                "@type" : "Answer",
+                "text"  : ` It supports up to 200A and 1000V DC. Your actual speed depends on the charger and your car.`
+            }
+          },
+          {
+            "@type" : "Question",
+            "name"  : "Is it safe to use outdoors?",
+            "acceptedAnswer": {
+                "@type" : "Answer",
+                "text"  : `Yes. It has higher rating, a flame-retardant housing and built-in overvoltage, overcurrent and short-circuit protection.`
+            }
+          },
+        ]
+      }
+    }
   },
   {
     id: "eva-004",
@@ -748,7 +916,7 @@ export const accessories = [
     previousPrice: "4000 AED",
     image: CCS2TOGBT,
     altTag: "PlusX CCS2 to GB/T DC fast charging adapter",
-    description: "This GB/T to CCS2 adapter enables compatible electric vehicles to access fast DC charging stations, offering high-power performance, built-in safety protections, durable construction, and convenient plug-and-play operation.",
+    description: "Charge a China-market EV with a GB/T DC port at CCS2 fast chargers across the UAE. No software or setup needed.",
     compatible: "European/GCC spec to Chinese spec",
     output: "AC 11 KW",
     warrenty: "2 years warranty from the date of installation",
@@ -757,27 +925,104 @@ export const accessories = [
     metaDescription: "Charge China-market GB/T EVs (BYD, NIO, XPeng and more) at CCS2 fast chargers in the UAE. Up to 1000V / 250A DC, IP54/IP55. Now AED 3,500.",
 
     introData: {
-      title: "PlusX CCS2 TO GB/T Adapter",
+      title: "CCS2 to GB/T Adapter for Chinese-Import EVs",
       // buttonText: "Request Assistance",
       // buttonText: "Download the app to required services",
       // isDisplayButton: true,
       // link: '#',
       // content: `The PlusX Portable EV Charger is a compact, powerful, and easy-to-use 7 kW AC charger designed for homes, apartments, villas, offices, commercial spaces, and fleet operations. Fully compatible with all GCC electric vehicles, it offers safe, and reliable charging with built-in protection against voltage, current, and temperature fluctuations. Its plug-and-charge design makes daily EV charging simple and convenient without complex installation. Ideal for EV owners and businesses looking for a dependable, portable solution, the PlusX Portable EV Charger delivers unmatched flexibility, universal compatibility, and performance for every charging need in the GCC.`,
-      content: `A highly compatible DC (Fast Charger) adapter for charging Chinese-imported electric vehicles at CCS2 stations. Works with all EVs equipped with a GB/T port, including VW, BMW, Mercedes, BYD, Nio, Xpeng, Chery, and more, making charging simple and reliable.`,
+      content: `EVs built for the Chinese market use the GB/T charging standard. UAE fast chargers use CCS2, so a GB/T car cannot plug in directly. The PlusX CCS2 to GB/T Adapter connects the two, giving your car access to CCS2 DC fast-charging networks in the UAE and the Middle East.`,
+      content2: `It supports high-power DC charging, has built-in safety protection, and is built for outdoor use. Connect it to the charger, plug into your car, and charge.`,
     }
     ,
-    features: {
-      items: [
-        "Supports high-power DC charging (up to 1000V / 250A, depending on charger and vehicle capacity) for efficient charging performance",
-        "Allows GB/T vehicles to use the more widely available CCS2 charging infrastructure in regions such as the UAE, Europe, and the Middle East",
-        "Built-in safeguards against overvoltage, overcurrent, overheat, and short circuits",
-        "IP54/IP55-rated construction for outdoor charging use; made with flame-retardant, high-impact materials for durability",
-        "No software or setup required - just connect the adapter between the CCS2 charger and your GB/T vehicle",
-        // "Lightweight and easy to carry, perfect for long-distance drivers and fleet operators",
-      ],
-      buttonText: "Specification",
-      buttonLink: "#",
+    // features: {
+    //   items: [
+    //     "Supports high-power DC charging (up to 1000V / 250A, depending on charger and vehicle capacity) for efficient charging performance",
+    //     "Allows GB/T vehicles to use the more widely available CCS2 charging infrastructure in regions such as the UAE, Europe, and the Middle East",
+    //     "Built-in safeguards against overvoltage, overcurrent, overheat, and short circuits",
+    //     "IP54/IP55-rated construction for outdoor charging use; made with flame-retardant, high-impact materials for durability",
+    //     "No software or setup required - just connect the adapter between the CCS2 charger and your GB/T vehicle",
+    //     // "Lightweight and easy to carry, perfect for long-distance drivers and fleet operators",
+    //   ],
+    //   buttonText: "Specification",
+    //   buttonLink: "#",
+    // },
+    table: {
+      type: "table",
+      title: "Features",
+      columns: [ "Spec", "Value" ],
+      rows: [
+        [
+          "Station side",
+          "CCS2 (DC)",
+        ],
+        [
+          "Car side",
+          "GB/T (DC)",
+        ],
+        [
+          "Max power",
+          "Up to 1000V / 250A, depending on charger and vehicle",
+        ],
+        [
+          "Protection",
+          "Overvoltage, overcurrent, short circuit",
+        ],
+        [
+          "Weather rating",
+          "IP54/IP55",
+        ],
+        [
+          "Housing",
+          "Flame-retardant, high-impact material",
+        ],
+        [
+          "Setup",
+          "No software or setup needed",
+        ],
+      ]
     },
+    faq: {
+      type: "faq",
+      schema :{
+        "@context"  : "https://schema.org",
+        "@type"     : "FAQPage",
+        mainEntity: [
+          {
+            "@type" : "Question",
+            "name"  : "Can a Chinese-import EV charge at UAE fast chargers?",
+            "acceptedAnswer": {
+                "@type" : "Answer",
+                "text"  : "Yes. With a CCS2 to GB/T adapter, an EV with a GB/T DC port can use CCS2 fast chargers in the UAE."
+            }
+          },
+          {
+            "@type" : "Question",
+            "name"  : "Which cars need a CCS2 to GB/T adapter?",
+            "acceptedAnswer": {
+                "@type" : "Answer",
+                "text"  : "Cars built for the Chinese market with a GB/T DC port, such as China-market BYD, NIO, XPeng, Chery, VW, BMW and Mercedes models."
+            }
+          },
+          {
+            "@type" : "Question",
+            "name"  : "How fast does it charge?",
+            "acceptedAnswer": {
+                "@type" : "Answer",
+                "text"  : `Up to 1000V and 250A DC. Actual speed depends on the charger and your car.`
+            }
+          },
+          {
+            "@type" : "Question",
+            "name"  : "Do I need any software or setup?",
+            "acceptedAnswer": {
+                "@type" : "Answer",
+                "text"  : `No. Plug the adapter into the charger and your car, then charge.`
+            }
+          }
+        ]
+      }
+    }
   },
   {
     id: "eva-005",
@@ -787,7 +1032,7 @@ export const accessories = [
     previousPrice: "1000 AED",
     image: NACSTOT2,
     altTag: "PlusX CCS2 to NACS adapter for charging a Tesla",
-    description: "Charge compatible Tesla vehicles at CCS2 stations with this NACS adapter, delivering high-power DC charging, reliable safety protection, and a durable, weather-resistant design for convenient charging.",
+    description: "Charge a Tesla with a NACS port at CCS2 DC fast chargers in the UAE. Weather-resistant, with built-in safety protection and no setup.",
     compatible: "Tesla Model 3/Y/S/X - GCC Spec to Tesla",
     output: "AC 22 KW",
     warrenty: "2 years warranty from the date of installation",
@@ -796,26 +1041,103 @@ export const accessories = [
     metaDescription: "Charge NACS-port Teslas at CCS2 fast chargers in the UAE. Up to 1000V / 250A DC, IP54/IP55 and built-in safety protection. Now AED 950.",
 
     introData: {
-      title: "PlusX CCS2 to NACS (Tesla) Adapter",
+      title: "CCS2 to NACS Adapter for Tesla",
       // buttonText: "Request Assistance",
       // buttonText: "Download the app to required services",
       // isDisplayButton: true,
       // link: '#',
-      content: `The CCS2 - NACS adapter allows Tesla vehicles with an NACS port to charge at CCS2 charging stations. It’s ideal for Tesla owners in regions where CCS2 infrastructure is common, such as Europe or the GCC. The adapter supports fast DC charging, ensuring a safe, reliable, and convenient connection between your Tesla and CCS2 chargers.`,
+      content: `Teslas built for North America use the NACS charging port. Public fast chargers in the UAE and the GCC use CCS2. The PlusX CCS2 to NACS Adapter lets your NACS Tesla charge at those CCS2 stations, so you are not limited to one network.`,
+      content2: `There is nothing to configure or update. Connect the adapter to the CCS2 cable, plug it into your Tesla and charge.`,
     }
     ,
-    features: {
-      items: [
-        "Provides high-power DC charging (up to 1000V / 250A, depending on charger and vehicle compatibility) for rapid charging at public CCS2 stations",
-        "Designed for Tesla vehicles equipped with NACS connectors, enabling use of CCS2 chargers commonly found across the UAE, Europe, and Asia",
-        "Equipped with overcurrent, overvoltage, overtemperature, and leakage protection systems to ensure safe and stable charging sessions",
-        "Durable, flame-retardant housing with IP54/IP55 protection rating for outdoor charging use",
-        "No configuration or updates needed - simply connect to the CCS2 charger and your Tesla vehicle",
-        // "Lightweight and easy to store; ideal for road trips or areas with mixed charging infrastructure",
-      ],
-      buttonText: "Specification",
-      buttonLink: "#",
+    // features: {
+    //   items: [
+    //     "Provides high-power DC charging (up to 1000V / 250A, depending on charger and vehicle compatibility) for rapid charging at public CCS2 stations",
+    //     "Designed for Tesla vehicles equipped with NACS connectors, enabling use of CCS2 chargers commonly found across the UAE, Europe, and Asia",
+    //     "Equipped with overcurrent, overvoltage, overtemperature, and leakage protection systems to ensure safe and stable charging sessions",
+    //     "Durable, flame-retardant housing with IP54/IP55 protection rating for outdoor charging use",
+    //     "No configuration or updates needed - simply connect to the CCS2 charger and your Tesla vehicle",
+    //     // "Lightweight and easy to store; ideal for road trips or areas with mixed charging infrastructure",
+    //   ],
+    //   buttonText: "Specification",
+    //   buttonLink: "#",
+    // },
+    table: {
+      type: "table",
+      title: "Features",
+      columns: [ "Spec", "Value" ],
+      rows: [
+        [
+          "Station side",
+          "CCS2 (DC)",
+        ],
+        [
+          "Car side",
+          "NACS (Tesla)",
+        ],
+        [
+          "Max power",
+          "Up to 1000V / 250A, depending on charger and vehicle",
+        ],
+        [
+          "Protection",
+          "Overvoltage, overcurrent, short circuit",
+        ],
+        [
+          "Weather rating",
+          "IP54/IP55",
+        ],
+        [
+          "Housing",
+          "Flame-retardant",
+        ],
+        [
+          "Setup",
+          "No configuration or updates needed",
+        ],
+      ]
     },
+    faq: {
+      type: "faq",
+      schema :{
+        "@context"  : "https://schema.org",
+        "@type"     : "FAQPage",
+        mainEntity: [
+          {
+            "@type" : "Question",
+            "name"  : "Can I charge a US-spec Tesla at CCS2 chargers in the UAE?",
+            "acceptedAnswer": {
+                "@type" : "Answer",
+                "text"  : "Yes. A CCS2 to NACS adapter lets a Tesla with a NACS port charge at CCS2 DC fast chargers in the UAE."
+            }
+          },
+          {
+            "@type" : "Question",
+            "name"  : "How fast does the NACS adapter charge?",
+            "acceptedAnswer": {
+                "@type" : "Answer",
+                "text"  : "Up to 1000V and 250A DC. Actual speed depends on the charger and your car."
+            }
+          },
+          {
+            "@type" : "Question",
+            "name"  : "Is it safe to use?",
+            "acceptedAnswer": {
+                "@type" : "Answer",
+                "text"  : `Yes. It has overcurrent, overvoltage, over-temperature and leakage protection, a flame-retardant housing and an IP54/IP55 rating.`
+            }
+          },
+          {
+            "@type" : "Question",
+            "name"  : "How much does it cost?",
+            "acceptedAnswer": {
+                "@type" : "Answer",
+                "text"  : `AED 950 at PlusX Electric.`
+            }
+          }
+        ]
+      }
+    }
   },
   {
     id: "eva-006",
@@ -825,35 +1147,96 @@ export const accessories = [
     previousPrice: "500 AED",
     image: TYPE2TYPE1,
     altTag: "PlusX Type 2 to Type 1 J1772 AC charging adapter",
-    description: "Connect Type 1 electric vehicles to Type 2 AC charging stations with this compact adapter, offering dependable charging, essential safety protections, and convenient portability for everyday use.",
+    description: "Charge a Type 1 EV at Type 2 AC chargers at home, at work or at public stations in the UAE. Compact and easy to carry.",
     compatible: "American Specs to GCC/European Specs",
     output: "DC 20 KW",
     warrenty: "2 years warranty from the date of installation",
     inStock: true,
-    metaTitle: "Type 2 to Type 1 (J1772) AC Adapter UAE | PlusX Electric",
-    metaDescription: "Charge Type 1 (J1772) EVs at Type 2 AC chargers at home, work or public stations in the UAE. Built-in safety protection. Now AED 469.",
+    metaTitle: "Type 2 to Type 1 AC Adapter UAE | PlusX Electric",
+    metaDescription: "Charge Type 1 EVs at Type 2 AC chargers at home, work or public stations in the UAE. Built-in safety protection. Now AED 469.",
 
     introData: {
-      title: "PlusX Type 2 to Type 1 Adapter",
+      title: "Type 2 to Type 1 Adapter for AC Charging",
       // buttonText: "Request Assistance",
       // buttonText: "Download the app to required services",
       // isDisplayButton: true,
       // link: '#',
-      content: `This adapter allows EVs with a Type 1 (SAE J1772) charging port to connect to Type 2 AC charging stations. Perfect for EV owners in regions where Type 2 chargers are standard, it provides a safe and reliable connection for home, work, or public charging. The adapter supports standard AC charging.`,
+      content: `AC chargers in the UAE, Europe and much of Asia use the Type 2 connector. Many US and Japanese-spec EVs have a Type 1 port instead. The PlusX Type 2 to Type 1 Adapter connects the two, so you can use standard Type 2 AC chargers.`,
+      content2: `It supports single-phase AC charging, has built-in safety protection, and is small enough for daily use or travel.`,
     }
     ,
-    features: {
-      items: [
-        "Supports single-phase AC charging, ideal for public and home charging points",
-        "Enables EVs with Type 1 inlets to connect to Type 2 sockets commonly found across the UAE, Europe, and Asia",
-        "Equipped with protection features for overcurrent, overvoltage, and overheating to ensure safe charging",
-        "Portable design makes it easy to carry and store in your EV for daily use or travel",
-        // "Built from flame-retardant, high-strength materials with IP54/IP55 protection for outdoor use",
-        // "No configuration or installation required - simply plug the adapter between the charger and the vehicle",
-      ],
-      buttonText: "Specification",
-      buttonLink: "#",
+    // features: {
+    //   items: [
+    //     "Supports single-phase AC charging, ideal for public and home charging points",
+    //     "Enables EVs with Type 1 inlets to connect to Type 2 sockets commonly found across the UAE, Europe, and Asia",
+    //     "Equipped with protection features for overcurrent, overvoltage, and overheating to ensure safe charging",
+    //     "Portable design makes it easy to carry and store in your EV for daily use or travel",
+    //     // "Built from flame-retardant, high-strength materials with IP54/IP55 protection for outdoor use",
+    //     // "No configuration or installation required - simply plug the adapter between the charger and the vehicle",
+    //   ],
+    //   buttonText: "Specification",
+    //   buttonLink: "#",
+    // },
+    table: {
+      type: "table",
+      title: "Features",
+      columns: [ "Spec", "Value" ],
+      rows: [
+        [
+          "Station side",
+          "Type 2 (AC)",
+        ],
+        [
+          "Car side",
+          "Type 1",
+        ],
+        [
+          "Charging type",
+          "Single-phase AC",
+        ],
+        [
+          "Protection",
+          "Overvoltage, overcurrent, short circuit",
+        ],
+        [
+          "Use",
+          "Home, work and public AC chargers",
+        ],
+      ]
     },
+    faq: {
+      type: "faq",
+      schema :{
+        "@context"  : "https://schema.org",
+        "@type"     : "FAQPage",
+        mainEntity: [
+          {
+            "@type" : "Question",
+            "name"  : "What is a Type 2 to Type 1 adapter?",
+            "acceptedAnswer": {
+                "@type" : "Answer",
+                "text"  : "It lets an EV with a Type 1 port charge from a Type 2 AC charger, the standard used in the UAE."
+            }
+          },
+          {
+            "@type" : "Question",
+            "name"  : "Does it work for fast charging?",
+            "acceptedAnswer": {
+                "@type" : "Answer",
+                "text"  : "No. It is for AC charging (single-phase) at home, work and public AC points. For DC fast charging, see the CCS2 to CCS1 Adapter."
+            }
+          },
+          {
+            "@type" : "Question",
+            "name"  : "Is it safe?",
+            "acceptedAnswer": {
+                "@type" : "Answer",
+                "text"  : `Yes. It has built-in protection against overcurrent, overvoltage and overheating.`
+            }
+          }
+        ]
+      }
+    }
   },
   {
     id: "eva-007",
@@ -863,7 +1246,7 @@ export const accessories = [
     previousPrice: "1000 AED",
     image: T2T2,
     altTag: "PlusX Type 2 to GB/T AC charging adapter",
-    description: "A versatile Type 2 adapter designed for convenient AC charging, supporting single-phase and three-phase power while offering reliable safety protection and a compact, travel-friendly design.",
+    description: "Charge an EV with a GB/T AC port from Type 2 home wallboxes and public AC chargers in the UAE. Single- or three-phase, up to 22kW.",
     compatible: "Chinese Spec to GCC/European Spec",
     output: "DC 30 KW",
     warrenty: "2 years warranty from the date of installation",
@@ -872,26 +1255,91 @@ export const accessories = [
     metaDescription: "Charge GB/T EVs at Type 2 AC chargers in the UAE. Single- or three-phase, up to 22kW depending on model and charger. Now AED 600.",
 
     introData: {
-      title: "PlusX Type 2 to Type 2 (GB/T) Adapter",
+      title: "Type 2 to GB/T AC Charging Adapter",
       // buttonText: "Request Assistance",
       // buttonText: "Download the app to required services",
       // isDisplayButton: true,
       // link: '#',
-      content: `This adapter allows electric vehicles with a Type 2 charging port to connect seamlessly to Type 2 AC charging stations. Ideal for regions where Type 2 infrastructure is standard, it ensures a safe, reliable, and convenient connection for home, work, or public charging. Compact and easy to use, it’s perfect for extending charging compatibility without any hassle.`,
+      content: `EVs built for the Chinese market use a GB/T AC charging port. Home wallboxes and public AC chargers in the UAE use Type 2. The PlusX Type 2 to GB/T Adapter connects the two, so you can charge at home, at work or at public AC points.`,
+      content2: `It works with single-phase and three-phase chargers, has built-in safety protection, and is compact enough to keep in the car. Pair it with the CCS2 to GB/T Adapter to cover both AC and DC fast charging.`,
     }
     ,
-    features: {
-      items: [
-        "Enables single-phase or three-phase AC charging (up to 7.4kW / 22kW depending on model and charger capacity)",
-        "Connects GB/T vehicles to widely available Type 2 chargers across the UAE, Europe, and other global regions",
-        "Built-in protection against overvoltage, overcurrent, overheating, and leakage for maximum safety",
-        "Compact design makes it easy to store in your vehicle for everyday or travel use",
-        // "Durable construction using flame-retardant, impact-resistant materials with IP54/IP55 protection rating for outdoor use",
-        // "No setup or software required - simply connect the adapter to the Type 2 charger and your GB/T vehicle",
-      ],
-      buttonText: "Specification",
-      buttonLink: "#",
+    // features: {
+    //   items: [
+    //     "Enables single-phase or three-phase AC charging (up to 7.4kW / 22kW depending on model and charger capacity)",
+    //     "Connects GB/T vehicles to widely available Type 2 chargers across the UAE, Europe, and other global regions",
+    //     "Built-in protection against overvoltage, overcurrent, overheating, and leakage for maximum safety",
+    //     "Compact design makes it easy to store in your vehicle for everyday or travel use",
+    //     // "Durable construction using flame-retardant, impact-resistant materials with IP54/IP55 protection rating for outdoor use",
+    //     // "No setup or software required - simply connect the adapter to the Type 2 charger and your GB/T vehicle",
+    //   ],
+    //   buttonText: "Specification",
+    //   buttonLink: "#",
+    // },
+    table: {
+      type: "table",
+      title: "Features",
+      columns: [ "Spec", "Value" ],
+      rows: [
+        [
+          "Station side",
+          "Type 2 (AC)",
+        ],
+        [
+          "Car side",
+          "GB/T (AC)",
+        ],
+        [
+          "Charging type",
+          "Single-phase or three-phase AC",
+        ],
+        [
+          "Max power",
+          "Up to 7.4kW or 22kW, depending on model and charger",
+        ],
+        [
+          "Protection",
+          "Overvoltage, overcurrent, short circuit",
+        ],
+        [
+          "Size",
+          "Compact, fits in the car",
+        ],
+      ]
     },
+    faq: {
+      type: "faq",
+      schema :{
+        "@context"  : "https://schema.org",
+        "@type"     : "FAQPage",
+        mainEntity: [
+          {
+            "@type" : "Question",
+            "name"  : "Can a Chinese-import EV charge from a Type 2 wallbox?",
+            "acceptedAnswer": {
+                "@type" : "Answer",
+                "text"  : "Yes. A Type 2 to GB/T adapter lets an EV with a GB/T AC port charge from Type 2 home wallboxes and public AC chargers."
+            }
+          },
+          {
+            "@type" : "Question",
+            "name"  : "How fast does it charge?",
+            "acceptedAnswer": {
+                "@type" : "Answer",
+                "text"  : "Up to 7.4kW on single-phase or 22kW on three-phase, depending on the adapter model, the charger and your car."
+            }
+          },
+          {
+            "@type" : "Question",
+            "name"  : "Do I also need a DC adapter?",
+            "acceptedAnswer": {
+                "@type" : "Answer",
+                "text"  : `For DC fast charging at CCS2 stations, use the CCS2 to GB/T Adapter. This adapter covers AC charging only.`
+            }
+          }
+        ]
+      }
+    }
   },
 ];
 
